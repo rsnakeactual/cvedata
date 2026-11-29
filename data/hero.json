@@ -1,10 +1,10 @@
 {
-  "totalCVEs": 433357,
-  "headlineHTML": "433,357 CVEs.<br><span>Here's what actually matters.</span>",
+  "totalCVEs": 433438,
+  "headlineHTML": "433,438 CVEs.<br><span>Here's what actually matters.</span>",
   "subtext": "Software vulnerabilities are flaws that attackers can exploit to break into systems. Thousands are discovered every year. Most of the data about them is hard to parse. Here it is in plain English.",
   "stats": [
     {
-      "value": 98842,
+      "value": 98923,
       "suffix": "",
       "isAccent": false,
       "isStatic": false,

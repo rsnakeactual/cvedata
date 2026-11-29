@@ -2,14 +2,14 @@
   "available": true,
   "items": [
     {
-      "num": "433,357",
+      "num": "433,438",
       "title": "The CVE flood",
-      "body": "98,842 CVEs were published in 2026. Total has passed 433,357 and keeps growing."
+      "body": "98,923 CVEs were published in 2026. Total has passed 433,438 and keeps growing."
     },
     {
-      "num": "4.66%",
+      "num": "4.67%",
       "title": "Critical ≠ exploited",
-      "body": "Only 4.66% of Critical CVEs are actually exploited. CVSS severity is not an indicator of what attackers use."
+      "body": "Only 4.67% of Critical CVEs are actually exploited. CVSS severity is not an indicator of what attackers use."
     },
     {
       "num": "20%",
@@ -19,7 +19,7 @@
     {
       "num": "9.8",
       "title": "Overrepresented scores",
-      "body": "CVSS 9.8 appears far more often than the calculator would predict (27575:1 ratio). Researchers and hackers have strong preferences."
+      "body": "CVSS 9.8 appears far more often than the calculator would predict (27583:1 ratio). Researchers and hackers have strong preferences."
     },
     {
       "num": "2",
@@ -27,7 +27,7 @@
       "body": "Exploited in the wild but no CVSS score. Companies can't prioritize these by CVSS alone."
     },
     {
-      "num": "19,234",
+      "num": "19,235",
       "title": "Rejected CVEs",
       "body": "Duplicates, errors, and non-vulnerabilities that slipped through. Quality control is straining."
     }
