@@ -6,7 +6,7 @@
   "scannableFireComplete": 182,
   "notScannableFire": 215,
   "cveUniverseSplit": {
-    "noKnownBreach": "427,064 (98.5%)",
+    "noKnownBreach": "427,144 (98.5%)",
     "breachesOnly": "5,688 (1.3%)",
     "breachesLosses": "633 (0.1%)"
   },

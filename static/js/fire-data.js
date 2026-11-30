@@ -246,8 +246,8 @@ window.__FIRE_OVERRIDES = {
       9,
       1,
       10,
-      7,
-      2,
+      6,
+      3,
       0,
       2,
       2,
@@ -469,10 +469,10 @@ window.__FIRE_OVERRIDES = {
   "fireNucleiOverlap": {
     "available": true,
     "fireTotal": 633,
-    "otherTotal": 4888,
+    "otherTotal": 4890,
     "both": 262,
     "fireOnly": 371,
-    "otherOnly": 4626,
+    "otherOnly": 4628,
     "stats": [
       {
         "number": "633",
@@ -483,7 +483,7 @@ window.__FIRE_OVERRIDES = {
         "desc": "In both FIRE and Nuclei"
       },
       {
-        "number": "4,888",
+        "number": "4,890",
         "desc": "Nuclei catalog"
       }
     ],
@@ -495,7 +495,7 @@ window.__FIRE_OVERRIDES = {
     "data": [
       371,
       262,
-      4626
+      4628
     ]
   },
   "fireMetasploitOverlap": {
@@ -561,10 +561,10 @@ window.__FIRE_OVERRIDES = {
   "fireExploitRefsOverlap": {
     "available": true,
     "fireTotal": 633,
-    "otherTotal": 48312,
+    "otherTotal": 48395,
     "both": 88,
     "fireOnly": 545,
-    "otherOnly": 48224,
+    "otherOnly": 48307,
     "stats": [
       {
         "number": "13.9%",
@@ -583,7 +583,7 @@ window.__FIRE_OVERRIDES = {
     "data": [
       545,
       88,
-      48224
+      48307
     ]
   },
   "fireGreenboneOverlap": {
@@ -3231,7 +3231,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 10,
-        "y": 14
+        "y": 15
       },
       {
         "x": 8.2,
@@ -3245,12 +3245,12 @@ window.__FIRE_OVERRIDES = {
     "available": true,
     "node": {
       "label": [
-        "Critical (49,360, 11.4%)",
-        "High (150,948, 34.8%)",
-        "Medium (182,341, 42.1%)",
-        "Low (17,540, 4.0%)",
-        "No-score (33,196, 7.7%)",
-        "No breach/loss (427,064, 98.5%)",
+        "Critical (49,368, 11.4%)",
+        "High (150,978, 34.8%)",
+        "Medium (182,378, 42.1%)",
+        "Low (17,544, 4.0%)",
+        "No-score (33,197, 7.7%)",
+        "No breach/loss (427,144, 98.5%)",
         "ICE (5,688, 1.3%)",
         "FIRE (633, 0.1%)"
       ],
@@ -3301,11 +3301,11 @@ window.__FIRE_OVERRIDES = {
         7
       ],
       "value": [
-        47003,
-        148335,
-        181206,
-        17499,
-        33021,
+        47011,
+        148365,
+        181243,
+        17503,
+        33022,
         2034,
         2386,
         1064,
@@ -5107,14 +5107,14 @@ window.__FIRE_OVERRIDES = {
   },
   "ransomfeedMitre": {
     "available": true,
-    "fireTotal": 333,
+    "fireTotal": 334,
     "otherTotal": 618,
     "both": 8,
-    "fireOnly": 325,
+    "fireOnly": 326,
     "otherOnly": 610,
     "stats": [
       {
-        "number": "333",
+        "number": "334",
         "desc": "RansomFeed.it gangs"
       },
       {
@@ -5132,7 +5132,7 @@ window.__FIRE_OVERRIDES = {
       "ATT&CK only"
     ],
     "data": [
-      325,
+      326,
       8,
       610
     ]
@@ -9521,7 +9521,7 @@ window.__FIRE_OVERRIDES = {
       ],
       "data": [
         21958,
-        305904
+        305983
       ],
       "topVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
     }
@@ -9556,5 +9556,5 @@ window.__FIRE_OVERRIDES = {
       }
     ]
   },
-  "lastUpdated": "2026/11/29"
+  "lastUpdated": "2026/11/30"
 };

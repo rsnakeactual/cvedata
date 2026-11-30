@@ -2,9 +2,9 @@
   "available": true,
   "items": [
     {
-      "num": "433,438",
+      "num": "433,763",
       "title": "The CVE flood",
-      "body": "98,923 CVEs were published in 2026. Total has passed 433,438 and keeps growing."
+      "body": "99,080 CVEs were published in 2026. Total has passed 433,763 and keeps growing."
     },
     {
       "num": "4.67%",
@@ -27,7 +27,7 @@
       "body": "Exploited in the wild but no CVSS score. Companies can't prioritize these by CVSS alone."
     },
     {
-      "num": "19,235",
+      "num": "19,400",
       "title": "Rejected CVEs",
       "body": "Duplicates, errors, and non-vulnerabilities that slipped through. Quality control is straining."
     }
