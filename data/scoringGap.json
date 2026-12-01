@@ -107,7 +107,7 @@
     },
     {
       "year": "2025",
-      "pct": 90.9
+      "pct": 90.6
     },
     {
       "year": "2026",
@@ -116,7 +116,7 @@
   ],
   "stats": [
     {
-      "number": "11,681",
+      "number": "11,711",
       "isAccent": true,
       "desc": "Unscored CVEs in 2026,  NVD backlog varies by year"
     },

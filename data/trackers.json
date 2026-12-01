@@ -3,22 +3,22 @@
   "items": [
     {
       "name": "CVSS Critical (≥9.0)",
-      "value": 49368,
+      "value": 49394,
       "color": "#E63946"
     },
     {
       "name": "EPSS Critical (≥0.9)",
-      "value": 565,
+      "value": 567,
       "color": "#F97316"
     },
     {
       "name": "VulnCheck KEV",
-      "value": 6179,
+      "value": 6193,
       "color": "#EAB308"
     },
     {
       "name": "CISA KEV",
-      "value": 1808,
+      "value": 1810,
       "color": "#DC2626"
     },
     {
@@ -27,7 +27,7 @@
       "color": "#2563EB"
     }
   ],
-  "maxValue": 49368,
+  "maxValue": 49394,
   "vendorsByTracker": {
     "CVSS Critical (≥9.0)": {
       "labels": [
@@ -45,7 +45,7 @@
         "Linux"
       ],
       "data": [
-        7781,
+        7807,
         2116,
         1879,
         1471,
@@ -107,7 +107,7 @@
       "data": [
         706,
         154,
-        150,
+        153,
         141,
         129,
         95,
@@ -115,7 +115,7 @@
         80,
         63,
         60,
-        58,
+        59,
         51
       ]
     },

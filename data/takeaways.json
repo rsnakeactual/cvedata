@@ -2,9 +2,9 @@
   "available": true,
   "items": [
     {
-      "num": "433,763",
+      "num": "435,429",
       "title": "The CVE flood",
-      "body": "99,080 CVEs were published in 2026. Total has passed 433,763 and keeps growing."
+      "body": "100,738 CVEs were published in 2026. Total has passed 435,429 and keeps growing."
     },
     {
       "num": "4.67%",
@@ -19,17 +19,17 @@
     {
       "num": "9.8",
       "title": "Overrepresented scores",
-      "body": "CVSS 9.8 appears far more often than the calculator would predict (27583:1 ratio). Researchers and hackers have strong preferences."
-    },
-    {
-      "num": "2",
-      "title": "KEVs with no score",
-      "body": "Exploited in the wild but no CVSS score. Companies can't prioritize these by CVSS alone."
+      "body": "CVSS 9.8 appears far more often than the calculator would predict (27584:1 ratio). Researchers and hackers have strong preferences."
     },
     {
       "num": "19,400",
       "title": "Rejected CVEs",
       "body": "Duplicates, errors, and non-vulnerabilities that slipped through. Quality control is straining."
+    },
+    {
+      "num": "26 days",
+      "title": "Publication delay",
+      "body": "Median time from discovery to CVE publication. The gap leaves flaws known but untracked."
     }
   ]
 }

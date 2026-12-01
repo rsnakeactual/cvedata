@@ -49,17 +49,17 @@
     168,
     166,
     191,
-    231
+    233
   ],
   "firstYear": 2002,
   "stats": [
     {
-      "number": "1,808",
+      "number": "1,810",
       "isAccent": true,
       "desc": "Total KEVs in CISA's catalog — the definitive list of \"known used\" vulnerabilities"
     },
     {
-      "number": "231",
+      "number": "233",
       "isAccent": false,
       "desc": "KEVs in 2026 — the peak year"
     },
@@ -67,11 +67,6 @@
       "number": "1.4",
       "isAccent": false,
       "desc": "New KEVs added per week on average since the catalog's first year of known vulnerabilites in  2002"
-    },
-    {
-      "number": "2",
-      "isAccent": true,
-      "desc": "KEVs with no CVSS score at all. Companies can't prioritize these by CVSS alone, yet hackers are using them."
     }
   ]
 }
