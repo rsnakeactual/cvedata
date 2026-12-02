@@ -1,10 +1,10 @@
 {
   "available": true,
   "fireTotal": 633,
-  "otherTotal": 1834,
+  "otherTotal": 1841,
   "both": 439,
   "fireOnly": 194,
-  "otherOnly": 1395,
+  "otherOnly": 1402,
   "stats": [
     {
       "number": "633",
@@ -15,7 +15,7 @@
       "desc": "In both FIRE and EUVD KEV"
     },
     {
-      "number": "1,834",
+      "number": "1,841",
       "desc": "EUVD KEV catalog"
     }
   ],
@@ -27,6 +27,6 @@
   "data": [
     194,
     439,
-    1395
+    1402
   ]
 }

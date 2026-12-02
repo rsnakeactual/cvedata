@@ -1,12 +1,12 @@
 {
   "available": true,
-  "cvelistTotal": 435429,
+  "cvelistTotal": 436032,
   "bars": [
     {
       "name": "EUVD (EU)",
       "overlapPct": 100,
-      "overlapCount": 433920,
-      "dbTotal": 491848,
+      "overlapCount": 434541,
+      "dbTotal": 492469,
       "scoreDisagreePct": 20
     },
     {
@@ -26,19 +26,19 @@
     {
       "name": "CNVD (China)",
       "overlapPct": 25,
-      "overlapCount": 108364,
-      "dbTotal": 108547,
+      "overlapCount": 108505,
+      "dbTotal": 108691,
       "scoreDisagreePct": 20
     }
   ],
   "stats": [
     {
-      "number": "435,429",
+      "number": "436,032",
       "desc": "CVEs in cvelistV5 (baseline)"
     },
     {
-      "number": "433,920 overlap (100% of cvelistV5)",
-      "desc": "EUVD (EU): 491,848 total"
+      "number": "434,541 overlap (100% of cvelistV5)",
+      "desc": "EUVD (EU): 492,469 total"
     },
     {
       "number": "318,160 overlap (73% of cvelistV5)",
@@ -49,8 +49,8 @@
       "desc": "BDU (Russia): 90,825 total"
     },
     {
-      "number": "108,364 overlap (25% of cvelistV5)",
-      "desc": "CNVD (China): 108,547 total"
+      "number": "108,505 overlap (25% of cvelistV5)",
+      "desc": "CNVD (China): 108,691 total"
     }
   ]
 }

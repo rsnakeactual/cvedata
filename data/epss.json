@@ -7,10 +7,10 @@
     "50-100%"
   ],
   "data": [
-    81.4,
-    14.9,
-    2.8,
-    0.8
+    81.3,
+    14.4,
+    3.2,
+    1.1
   ],
   "colors": [
     "#D4D4D4",
@@ -20,7 +20,7 @@
   ],
   "insights": [
     {
-      "number": "62%",
+      "number": "64%",
       "desc": "Of all vulnerabilities have less than a 1% chance of being exploited in the next month."
     },
     {

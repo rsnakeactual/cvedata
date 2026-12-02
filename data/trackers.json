@@ -3,17 +3,17 @@
   "items": [
     {
       "name": "CVSS Critical (≥9.0)",
-      "value": 49394,
+      "value": 49439,
       "color": "#E63946"
     },
     {
       "name": "EPSS Critical (≥0.9)",
-      "value": 567,
+      "value": 866,
       "color": "#F97316"
     },
     {
       "name": "VulnCheck KEV",
-      "value": 6193,
+      "value": 6211,
       "color": "#EAB308"
     },
     {
@@ -27,7 +27,7 @@
       "color": "#2563EB"
     }
   ],
-  "maxValue": 49394,
+  "maxValue": 49439,
   "vendorsByTracker": {
     "CVSS Critical (≥9.0)": {
       "labels": [
@@ -41,59 +41,59 @@
         "Ibm",
         "Apache",
         "Cisco",
-        "Tenda",
-        "Linux"
+        "Linux",
+        "Tenda"
       ],
       "data": [
-        7807,
-        2116,
+        7830,
+        2118,
         1879,
         1471,
-        1331,
+        1333,
         993,
         901,
         696,
         650,
         580,
-        572,
-        570
+        573,
+        572
       ]
     },
     "EPSS Critical (≥0.9)": {
       "labels": [
-        "Apache",
         "Microsoft",
+        "Apache",
         "Oracle",
         "Adobe",
+        "Ivanti",
         "Cisco",
         "Zohocorp",
-        "Ivanti",
+        "Atlassian",
         "Dlink",
         "Vmware",
-        "Atlassian",
-        "Aladdin",
-        "Jenkins"
+        "Fortinet",
+        "Solarwinds"
       ],
       "data": [
-        62,
-        57,
-        36,
-        25,
-        15,
-        14,
+        81,
+        80,
+        42,
+        33,
+        32,
+        23,
+        20,
+        17,
+        16,
         14,
         12,
-        12,
-        11,
-        9,
-        8
+        10
       ]
     },
     "VulnCheck KEV": {
       "labels": [
         "Microsoft",
-        "Adobe",
         "Apache",
+        "Adobe",
         "Cisco",
         "Apple",
         "Google",
@@ -106,8 +106,8 @@
       ],
       "data": [
         706,
+        155,
         154,
-        153,
         141,
         129,
         95,
