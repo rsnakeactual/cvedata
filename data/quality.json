@@ -58,7 +58,7 @@
     840,
     868,
     1970,
-    1436
+    1460
   ],
   "disputed": [
     0,
@@ -92,7 +92,7 @@
   ],
   "stats": [
     {
-      "number": "19,412",
+      "number": "19,436",
       "desc": "Total rejected CVEs (duplicates, errors, non-vulnerabilities)"
     },
     {
