@@ -3,22 +3,22 @@
   "items": [
     {
       "name": "CVSS Critical (≥9.0)",
-      "value": 49474,
+      "value": 49521,
       "color": "#E63946"
     },
     {
       "name": "EPSS Critical (≥0.9)",
-      "value": 866,
+      "value": 869,
       "color": "#F97316"
     },
     {
       "name": "VulnCheck KEV",
-      "value": 6225,
+      "value": 6240,
       "color": "#EAB308"
     },
     {
       "name": "CISA KEV",
-      "value": 1810,
+      "value": 1811,
       "color": "#DC2626"
     },
     {
@@ -27,7 +27,7 @@
       "color": "#2563EB"
     }
   ],
-  "maxValue": 49474,
+  "maxValue": 49521,
   "vendorsByTracker": {
     "CVSS Critical (≥9.0)": {
       "labels": [
@@ -40,22 +40,22 @@
         "Mozilla",
         "Ibm",
         "Apache",
-        "Cisco",
         "Linux",
+        "Cisco",
         "Tenda"
       ],
       "data": [
-        7833,
-        2119,
+        7867,
+        2120,
         1900,
         1471,
-        1336,
-        993,
+        1340,
+        996,
         901,
         696,
         650,
+        581,
         580,
-        576,
         572
       ]
     },
@@ -78,7 +78,7 @@
         81,
         80,
         42,
-        33,
+        34,
         32,
         23,
         20,

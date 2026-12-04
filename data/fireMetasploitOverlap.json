@@ -1,10 +1,10 @@
 {
   "available": true,
   "fireTotal": 633,
-  "otherTotal": 3253,
+  "otherTotal": 3254,
   "both": 238,
   "fireOnly": 395,
-  "otherOnly": 3015,
+  "otherOnly": 3016,
   "stats": [
     {
       "number": "633",
@@ -15,7 +15,7 @@
       "desc": "In both FIRE and Metasploit"
     },
     {
-      "number": "3,253",
+      "number": "3,254",
       "desc": "Metasploit catalog"
     }
   ],
@@ -27,6 +27,6 @@
   "data": [
     395,
     238,
-    3015
+    3016
   ]
 }
