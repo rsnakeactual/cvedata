@@ -1,26 +1,26 @@
 {
   "available": true,
-  "cvelistTotal": 438151,
+  "cvelistTotal": 438788,
   "bars": [
     {
       "name": "EUVD (EU)",
       "overlapPct": 100,
-      "overlapCount": 436605,
-      "dbTotal": 494533,
+      "overlapCount": 437251,
+      "dbTotal": 495179,
       "scoreDisagreePct": 20
     },
     {
       "name": "JVN iPedia (Japan)",
       "overlapPct": 73,
-      "overlapCount": 318160,
+      "overlapCount": 318161,
       "dbTotal": 318232,
       "scoreDisagreePct": 18
     },
     {
       "name": "BDU (Russia)",
       "overlapPct": 21,
-      "overlapCount": 90673,
-      "dbTotal": 90942,
+      "overlapCount": 91210,
+      "dbTotal": 91489,
       "scoreDisagreePct": 12
     },
     {
@@ -33,20 +33,20 @@
   ],
   "stats": [
     {
-      "number": "438,151",
+      "number": "438,788",
       "desc": "CVEs in cvelistV5 (baseline)"
     },
     {
-      "number": "436,605 overlap (100% of cvelistV5)",
-      "desc": "EUVD (EU): 494,533 total"
+      "number": "437,251 overlap (100% of cvelistV5)",
+      "desc": "EUVD (EU): 495,179 total"
     },
     {
-      "number": "318,160 overlap (73% of cvelistV5)",
+      "number": "318,161 overlap (73% of cvelistV5)",
       "desc": "JVN iPedia (Japan): 318,232 total"
     },
     {
-      "number": "90,673 overlap (21% of cvelistV5)",
-      "desc": "BDU (Russia): 90,942 total"
+      "number": "91,210 overlap (21% of cvelistV5)",
+      "desc": "BDU (Russia): 91,489 total"
     },
     {
       "number": "108,505 overlap (25% of cvelistV5)",

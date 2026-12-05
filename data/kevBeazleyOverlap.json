@@ -1,13 +1,13 @@
 {
   "available": true,
-  "kevTotal": 6286,
+  "kevTotal": 6299,
   "otherTotal": 124,
   "both": 124,
-  "kevOnly": 6162,
+  "kevOnly": 6175,
   "otherOnly": 0,
   "stats": [
     {
-      "number": "6,286",
+      "number": "6,299",
       "desc": "KEVs (combined catalog)"
     },
     {
@@ -25,7 +25,7 @@
     "Beazley only"
   ],
   "data": [
-    6162,
+    6175,
     124,
     0
   ]

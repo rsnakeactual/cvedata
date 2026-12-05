@@ -1,21 +1,21 @@
 {
   "available": true,
-  "kevTotal": 6286,
-  "otherTotal": 3254,
-  "both": 1057,
-  "kevOnly": 5229,
-  "otherOnly": 2197,
+  "kevTotal": 6299,
+  "otherTotal": 3259,
+  "both": 1063,
+  "kevOnly": 5236,
+  "otherOnly": 2196,
   "stats": [
     {
-      "number": "6,286",
+      "number": "6,299",
       "desc": "KEVs (combined catalog)"
     },
     {
-      "number": "1,057",
+      "number": "1,063",
       "desc": "In both KEVs and Metasploit"
     },
     {
-      "number": "3,254",
+      "number": "3,259",
       "desc": "Metasploit catalog"
     }
   ],
@@ -25,8 +25,8 @@
     "Metasploit only"
   ],
   "data": [
-    5229,
-    1057,
-    2197
+    5236,
+    1063,
+    2196
   ]
 }

@@ -3,22 +3,22 @@
   "items": [
     {
       "name": "CVSS Critical (≥9.0)",
-      "value": 49521,
+      "value": 49559,
       "color": "#E63946"
     },
     {
       "name": "EPSS Critical (≥0.9)",
-      "value": 869,
+      "value": 868,
       "color": "#F97316"
     },
     {
       "name": "VulnCheck KEV",
-      "value": 6240,
+      "value": 6253,
       "color": "#EAB308"
     },
     {
       "name": "CISA KEV",
-      "value": 1811,
+      "value": 1814,
       "color": "#DC2626"
     },
     {
@@ -27,7 +27,7 @@
       "color": "#2563EB"
     }
   ],
-  "maxValue": 49521,
+  "maxValue": 49559,
   "vendorsByTracker": {
     "CVSS Critical (≥9.0)": {
       "labels": [
@@ -45,16 +45,16 @@
         "Tenda"
       ],
       "data": [
-        7867,
-        2120,
-        1900,
-        1471,
+        7874,
+        2128,
+        1912,
+        1476,
         1340,
         996,
         901,
-        696,
+        697,
         650,
-        581,
+        585,
         580,
         572
       ]
@@ -105,7 +105,7 @@
         "Fortinet"
       ],
       "data": [
-        706,
+        707,
         156,
         154,
         141,
@@ -135,7 +135,7 @@
         "D-link"
       ],
       "data": [
-        391,
+        392,
         104,
         96,
         83,
@@ -195,7 +195,7 @@
     "D-link"
   ],
   "vendorData": [
-    391,
+    392,
     104,
     96,
     83,
