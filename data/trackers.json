@@ -3,7 +3,7 @@
   "items": [
     {
       "name": "CVSS Critical (≥9.0)",
-      "value": 49559,
+      "value": 49585,
       "color": "#E63946"
     },
     {
@@ -13,7 +13,7 @@
     },
     {
       "name": "VulnCheck KEV",
-      "value": 6253,
+      "value": 6257,
       "color": "#EAB308"
     },
     {
@@ -27,7 +27,7 @@
       "color": "#2563EB"
     }
   ],
-  "maxValue": 49559,
+  "maxValue": 49585,
   "vendorsByTracker": {
     "CVSS Critical (≥9.0)": {
       "labels": [
@@ -45,14 +45,14 @@
         "Tenda"
       ],
       "data": [
-        7874,
-        2128,
+        7896,
+        2129,
         1912,
-        1476,
+        1477,
         1340,
         996,
         901,
-        697,
+        698,
         650,
         585,
         580,

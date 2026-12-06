@@ -22,9 +22,9 @@
     49,
     44,
     38,
-    5688
+    5692
   ],
-  "kevTotal": 6299,
+  "kevTotal": 6303,
   "naCount": 2575,
   "stats": [
     {
@@ -32,7 +32,7 @@
       "desc": "Largest vendor bucket: Microsoft"
     },
     {
-      "number": "5,688",
+      "number": "5,692",
       "desc": "Other: vendors beyond top 9, plus CVEs without CNA vendor"
     },
     {

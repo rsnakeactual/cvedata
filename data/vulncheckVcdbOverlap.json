@@ -1,9 +1,9 @@
 {
   "available": true,
-  "vulncheckTotal": 6253,
+  "vulncheckTotal": 6257,
   "dbirTotal": 37,
   "both": 34,
-  "vulncheckOnly": 6219,
+  "vulncheckOnly": 6223,
   "dbirOnly": 3,
   "labels": [
     "VulnCheck only",
@@ -11,13 +11,13 @@
     "VCDB only"
   ],
   "data": [
-    6219,
+    6223,
     34,
     3
   ],
   "stats": [
     {
-      "number": "6,253",
+      "number": "6,257",
       "desc": "VulnCheck KEV"
     },
     {
