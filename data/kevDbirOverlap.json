@@ -1,13 +1,13 @@
 {
   "available": true,
-  "kevTotal": 6303,
+  "kevTotal": 6333,
   "otherTotal": 138,
   "both": 138,
-  "kevOnly": 6165,
+  "kevOnly": 6195,
   "otherOnly": 0,
   "stats": [
     {
-      "number": "6,303",
+      "number": "6,333",
       "desc": "KEVs (combined catalog)"
     },
     {
@@ -25,7 +25,7 @@
     "DBIR only"
   ],
   "data": [
-    6165,
+    6195,
     138,
     0
   ]
