@@ -1,21 +1,21 @@
 {
   "available": true,
-  "fireTotal": 633,
-  "otherTotal": 5005,
-  "both": 262,
-  "fireOnly": 371,
-  "otherOnly": 4743,
+  "fireTotal": 647,
+  "otherTotal": 5007,
+  "both": 268,
+  "fireOnly": 379,
+  "otherOnly": 4739,
   "stats": [
     {
-      "number": "633",
+      "number": "647",
       "desc": "FIRE vulnerabilities"
     },
     {
-      "number": "262",
+      "number": "268",
       "desc": "In both FIRE and Nuclei"
     },
     {
-      "number": "5,005",
+      "number": "5,007",
       "desc": "Nuclei catalog"
     }
   ],
@@ -25,8 +25,8 @@
     "Nuclei only"
   ],
   "data": [
-    371,
-    262,
-    4743
+    379,
+    268,
+    4739
   ]
 }

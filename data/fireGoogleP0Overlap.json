@@ -1,13 +1,13 @@
 {
   "available": true,
-  "fireTotal": 633,
+  "fireTotal": 647,
   "p0Total": 413,
   "both": 54,
-  "fireOnly": 579,
+  "fireOnly": 593,
   "p0Only": 359,
   "stats": [
     {
-      "number": "633",
+      "number": "647",
       "desc": "FIRE vulnerabilities"
     },
     {

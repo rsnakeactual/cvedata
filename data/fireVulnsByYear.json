@@ -41,17 +41,17 @@
     56,
     76,
     81,
-    85,
-    45
+    88,
+    56
   ],
-  "total": 633,
+  "total": 647,
   "stats": [
     {
       "number": "20",
       "desc": "The oldest vulnerability used in financial loss is 20 years old."
     },
     {
-      "number": "633",
+      "number": "647",
       "desc": "FIRE vulnerabilities in catalog"
     },
     {

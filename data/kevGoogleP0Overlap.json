@@ -1,13 +1,13 @@
 {
   "available": true,
-  "kevTotal": 6333,
+  "kevTotal": 6348,
   "otherTotal": 413,
   "both": 413,
-  "kevOnly": 5920,
+  "kevOnly": 5935,
   "otherOnly": 0,
   "stats": [
     {
-      "number": "6,333",
+      "number": "6,348",
       "desc": "KEVs"
     },
     {
@@ -27,7 +27,7 @@
     "Google P0 only"
   ],
   "data": [
-    5920,
+    5935,
     413,
     0
   ]

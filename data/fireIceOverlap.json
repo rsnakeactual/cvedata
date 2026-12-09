@@ -1,21 +1,21 @@
 {
   "available": true,
-  "fireTotal": 633,
-  "otherTotal": 6333,
-  "both": 537,
-  "fireOnly": 96,
-  "otherOnly": 5796,
+  "fireTotal": 647,
+  "otherTotal": 6348,
+  "both": 547,
+  "fireOnly": 100,
+  "otherOnly": 5801,
   "stats": [
     {
-      "number": "633",
+      "number": "647",
       "desc": "FIRE vulnerabilities"
     },
     {
-      "number": "537",
+      "number": "547",
       "desc": "In both FIRE and ICE (combined)"
     },
     {
-      "number": "6,333",
+      "number": "6,348",
       "desc": "ICE (combined) catalog"
     }
   ],
@@ -25,8 +25,8 @@
     "ICE only"
   ],
   "data": [
-    96,
-    537,
-    5796
+    100,
+    547,
+    5801
   ]
 }

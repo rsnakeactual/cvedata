@@ -14,17 +14,17 @@
   ],
   "data": [
     88,
-    35,
+    39,
     28,
-    23,
+    24,
     22,
-    16,
+    18,
     15,
     13,
     10,
-    384
+    391
   ],
-  "fireTotal": 633,
+  "fireTotal": 647,
   "naCount": 203,
   "stats": [
     {
@@ -32,7 +32,7 @@
       "desc": "Largest vendor bucket: Microsoft"
     },
     {
-      "number": "384",
+      "number": "391",
       "desc": "Other: vendors beyond top 9, plus CVEs without CNA vendor"
     },
     {

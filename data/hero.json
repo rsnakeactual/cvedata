@@ -1,10 +1,10 @@
 {
-  "totalCVEs": 440393,
-  "headlineHTML": "440,393 CVEs.<br><span>Here's what actually matters.</span>",
+  "totalCVEs": 443363,
+  "headlineHTML": "443,363 CVEs.<br><span>Here's what actually matters.</span>",
   "subtext": "Software vulnerabilities are flaws that attackers can exploit to break into systems. Thousands are discovered every year. Most of the data about them is hard to parse. Here it is in plain English.",
   "stats": [
     {
-      "value": 105690,
+      "value": 108648,
       "suffix": "",
       "isAccent": false,
       "isStatic": false,
@@ -17,7 +17,7 @@
       "desc": "Of all vulnerabilities are in CISA's Known Exploited Vulnerabilities (KEV) list"
     },
     {
-      "value": 26,
+      "value": 25,
       "suffix": " days",
       "isAccent": false,
       "isStatic": false,

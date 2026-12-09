@@ -667,118 +667,6 @@
       "kevCount": 41
     },
     {
-      "x": 82,
-      "y": 116,
-      "label": "Scattered Spider",
-      "fireCount": 82,
-      "kevCount": 116
-    },
-    {
-      "x": 53,
-      "y": 71,
-      "label": "LuminousMoth",
-      "fireCount": 53,
-      "kevCount": 71
-    },
-    {
-      "x": 63,
-      "y": 77,
-      "label": "Chimera",
-      "fireCount": 63,
-      "kevCount": 77
-    },
-    {
-      "x": 125,
-      "y": 141,
-      "label": "GALLIUM",
-      "fireCount": 125,
-      "kevCount": 141
-    },
-    {
-      "x": 65,
-      "y": 97,
-      "label": "APT3",
-      "fireCount": 65,
-      "kevCount": 97
-    },
-    {
-      "x": 46,
-      "y": 92,
-      "label": "ZIRCONIUM",
-      "fireCount": 46,
-      "kevCount": 92
-    },
-    {
-      "x": 129,
-      "y": 168,
-      "label": "BlackByte",
-      "fireCount": 129,
-      "kevCount": 168
-    },
-    {
-      "x": 108,
-      "y": 98,
-      "label": "Agrius",
-      "fireCount": 108,
-      "kevCount": 98
-    },
-    {
-      "x": 59,
-      "y": 58,
-      "label": "TeamTNT",
-      "fireCount": 59,
-      "kevCount": 58
-    },
-    {
-      "x": 102,
-      "y": 84,
-      "label": "GOLD SOUTHFIELD",
-      "fireCount": 102,
-      "kevCount": 84
-    },
-    {
-      "x": 112,
-      "y": 118,
-      "label": "INC Ransom",
-      "fireCount": 112,
-      "kevCount": 118
-    },
-    {
-      "x": 122,
-      "y": 127,
-      "label": "Medusa Group",
-      "fireCount": 122,
-      "kevCount": 127
-    },
-    {
-      "x": 10,
-      "y": 3,
-      "label": "DarkVishnya",
-      "fireCount": 10,
-      "kevCount": 3
-    },
-    {
-      "x": 117,
-      "y": 151,
-      "label": "ShinyHunters",
-      "fireCount": 117,
-      "kevCount": 151
-    },
-    {
-      "x": 21,
-      "y": 27,
-      "label": "Carbanak",
-      "fireCount": 21,
-      "kevCount": 27
-    },
-    {
-      "x": 47,
-      "y": 44,
-      "label": "Akira",
-      "fireCount": 47,
-      "kevCount": 44
-    },
-    {
       "x": 97,
       "y": 101,
       "label": "Rocke",
@@ -814,11 +702,32 @@
       "kevCount": 94
     },
     {
+      "x": 102,
+      "y": 84,
+      "label": "GOLD SOUTHFIELD",
+      "fireCount": 102,
+      "kevCount": 84
+    },
+    {
+      "x": 117,
+      "y": 151,
+      "label": "ShinyHunters",
+      "fireCount": 117,
+      "kevCount": 151
+    },
+    {
       "x": 119,
       "y": 124,
       "label": "FIN13",
       "fireCount": 119,
       "kevCount": 124
+    },
+    {
+      "x": 122,
+      "y": 127,
+      "label": "Medusa Group",
+      "fireCount": 122,
+      "kevCount": 127
     },
     {
       "x": 122,
@@ -842,11 +751,25 @@
       "kevCount": 112
     },
     {
+      "x": 129,
+      "y": 168,
+      "label": "BlackByte",
+      "fireCount": 129,
+      "kevCount": 168
+    },
+    {
       "x": 114,
       "y": 133,
       "label": "The Gentlemen",
       "fireCount": 114,
       "kevCount": 133
+    },
+    {
+      "x": 108,
+      "y": 98,
+      "label": "Agrius",
+      "fireCount": 108,
+      "kevCount": 98
     },
     {
       "x": 103,
@@ -863,11 +786,25 @@
       "kevCount": 80
     },
     {
+      "x": 125,
+      "y": 141,
+      "label": "GALLIUM",
+      "fireCount": 125,
+      "kevCount": 141
+    },
+    {
       "x": 96,
       "y": 91,
       "label": "Volatile Cedar",
       "fireCount": 96,
       "kevCount": 91
+    },
+    {
+      "x": 112,
+      "y": 118,
+      "label": "INC Ransom",
+      "fireCount": 112,
+      "kevCount": 118
     },
     {
       "x": 124,
@@ -919,11 +856,11 @@
       "kevCount": 133
     },
     {
-      "x": 68,
-      "y": 96,
-      "label": "LAPSUS$",
-      "fireCount": 68,
-      "kevCount": 96
+      "x": 82,
+      "y": 116,
+      "label": "Scattered Spider",
+      "fireCount": 82,
+      "kevCount": 116
     },
     {
       "x": 74,
@@ -940,11 +877,25 @@
       "kevCount": 57
     },
     {
+      "x": 53,
+      "y": 71,
+      "label": "LuminousMoth",
+      "fireCount": 53,
+      "kevCount": 71
+    },
+    {
       "x": 55,
       "y": 64,
       "label": "APT18",
       "fireCount": 55,
       "kevCount": 64
+    },
+    {
+      "x": 59,
+      "y": 58,
+      "label": "TeamTNT",
+      "fireCount": 59,
+      "kevCount": 58
     },
     {
       "x": 22,
@@ -968,6 +919,13 @@
       "kevCount": 24
     },
     {
+      "x": 46,
+      "y": 92,
+      "label": "ZIRCONIUM",
+      "fireCount": 46,
+      "kevCount": 92
+    },
+    {
       "x": 26,
       "y": 26,
       "label": "Metador",
@@ -980,6 +938,48 @@
       "label": "Mustard Tempest",
       "fireCount": 21,
       "kevCount": 59
+    },
+    {
+      "x": 65,
+      "y": 97,
+      "label": "APT3",
+      "fireCount": 65,
+      "kevCount": 97
+    },
+    {
+      "x": 63,
+      "y": 77,
+      "label": "Chimera",
+      "fireCount": 63,
+      "kevCount": 77
+    },
+    {
+      "x": 10,
+      "y": 3,
+      "label": "DarkVishnya",
+      "fireCount": 10,
+      "kevCount": 3
+    },
+    {
+      "x": 21,
+      "y": 27,
+      "label": "Carbanak",
+      "fireCount": 21,
+      "kevCount": 27
+    },
+    {
+      "x": 47,
+      "y": 44,
+      "label": "Akira",
+      "fireCount": 47,
+      "kevCount": 44
+    },
+    {
+      "x": 68,
+      "y": 96,
+      "label": "LAPSUS$",
+      "fireCount": 68,
+      "kevCount": 96
     },
     {
       "x": 25,
@@ -1031,20 +1031,6 @@
       "kevCount": 38
     },
     {
-      "x": 6,
-      "y": 0,
-      "label": "CopyKittens",
-      "fireCount": 6,
-      "kevCount": 0
-    },
-    {
-      "x": 23,
-      "y": 27,
-      "label": "POLONIUM",
-      "fireCount": 23,
-      "kevCount": 27
-    },
-    {
       "x": 17,
       "y": 9,
       "label": "Lotus Blossom",
@@ -1073,6 +1059,13 @@
       "kevCount": 29
     },
     {
+      "x": 23,
+      "y": 27,
+      "label": "POLONIUM",
+      "fireCount": 23,
+      "kevCount": 27
+    },
+    {
       "x": 20,
       "y": 29,
       "label": "Silent Librarian",
@@ -1085,6 +1078,13 @@
       "label": "Water Galura",
       "fireCount": 10,
       "kevCount": 5
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "label": "CopyKittens",
+      "fireCount": 6,
+      "kevCount": 0
     },
     {
       "x": 4,

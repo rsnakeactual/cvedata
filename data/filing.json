@@ -28,7 +28,8 @@
     "2023",
     "2024",
     "2025",
-    "2026"
+    "2026",
+    "2027"
   ],
   "mitre": [
     1574,
@@ -58,7 +59,8 @@
     6032,
     6303,
     4874,
-    2768
+    2768,
+    0
   ],
   "cna": [
     5,
@@ -86,14 +88,15 @@
     17330,
     20855,
     25488,
-    33081,
-    40861,
-    102922
+    33085,
+    40868,
+    105880,
+    1
   ],
-  "cnaPctLatest": 97,
+  "cnaPctLatest": 100,
   "insights": [
     {
-      "number": "97%",
+      "number": "100%",
       "desc": "Of CVEs in latest year were assigned by CNAs (companies), not MITRE."
     },
     {

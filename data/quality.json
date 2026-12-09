@@ -28,7 +28,8 @@
     "2023",
     "2024",
     "2025",
-    "2026"
+    "2026",
+    "2027"
   ],
   "rejected": [
     39,
@@ -58,7 +59,8 @@
     840,
     868,
     1970,
-    1502
+    1507,
+    1
   ],
   "disputed": [
     0,
@@ -88,11 +90,12 @@
     132,
     106,
     148,
-    62
+    62,
+    0
   ],
   "stats": [
     {
-      "number": "19,479",
+      "number": "19,485",
       "desc": "Total rejected CVEs (duplicates, errors, non-vulnerabilities)"
     },
     {

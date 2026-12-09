@@ -1,13 +1,13 @@
 {
   "available": true,
-  "fireTotal": 633,
-  "otherTotal": 75650,
+  "fireTotal": 647,
+  "otherTotal": 75651,
   "both": 174,
-  "fireOnly": 459,
-  "otherOnly": 75476,
+  "fireOnly": 473,
+  "otherOnly": 75477,
   "stats": [
     {
-      "number": "27.5%",
+      "number": "26.9%",
       "desc": "of FIRE vulns have an OpenVAS NASL"
     },
     {
@@ -21,8 +21,8 @@
     "OpenVAS only"
   ],
   "data": [
-    459,
+    473,
     174,
-    75476
+    75477
   ]
 }

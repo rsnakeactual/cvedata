@@ -1,17 +1,17 @@
 {
   "available": true,
-  "fireTotal": 633,
+  "fireTotal": 647,
   "otherTotal": 134,
-  "both": 55,
-  "fireOnly": 578,
-  "otherOnly": 79,
+  "both": 59,
+  "fireOnly": 588,
+  "otherOnly": 75,
   "stats": [
     {
-      "number": "633",
+      "number": "647",
       "desc": "FIRE vulnerabilities"
     },
     {
-      "number": "55",
+      "number": "59",
       "desc": "In both FIRE and Beazley Security"
     },
     {
@@ -25,8 +25,8 @@
     "Beazley only"
   ],
   "data": [
-    578,
-    55,
-    79
+    588,
+    59,
+    75
   ]
 }

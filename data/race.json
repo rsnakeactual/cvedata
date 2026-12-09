@@ -2,15 +2,15 @@
   "available": true,
   "speedMetrics": [
     {
-      "dayRange": "Day 0 – 26",
-      "value": "26",
+      "dayRange": "Day 0 – 25",
+      "value": "25",
       "label": "Median",
       "sublabel": "50% published",
-      "desc": "Half of all CVEs are published within 26 days of discovery. This is the fastest half of the pipeline.",
+      "desc": "Half of all CVEs are published within 25 days of discovery. This is the fastest half of the pipeline.",
       "color": "#22C55E"
     },
     {
-      "dayRange": "Day 27 – 104",
+      "dayRange": "Day 26 – 104",
       "value": "104",
       "label": "Mean",
       "sublabel": "average point",
@@ -18,15 +18,15 @@
       "color": "#F97316"
     },
     {
-      "dayRange": "Day 105 – 246",
-      "value": "246",
+      "dayRange": "Day 105 – 245",
+      "value": "245",
       "label": "90th percentile",
       "sublabel": "10% of CVEs still haven't been published by this point",
       "desc": "These are the stragglers in the system.",
       "color": "#E63946"
     },
     {
-      "dayRange": "Day 247+",
+      "dayRange": "Day 246+",
       "value": "6,263+",
       "label": "Long tail",
       "sublabel": "",
@@ -43,10 +43,10 @@
     "365+ days"
   ],
   "delayData": [
-    35.4,
-    17.9,
+    35.5,
+    18,
     19.3,
-    12.4,
+    12.3,
     9.4,
     5.5
   ],

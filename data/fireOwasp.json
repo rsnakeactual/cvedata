@@ -9,19 +9,19 @@
     "A04: Cryptographic Failures",
     "A02: Security Misconfiguration",
     "A10: Mishandling of Exceptional Conditions",
-    "A03: Software Supply Chain Failures",
-    "A09: Security Logging & Alerting Failures"
+    "A09: Security Logging & Alerting Failures",
+    "A03: Software Supply Chain Failures"
   ],
   "data": [
-    139,
-    110,
-    76,
-    45,
-    30,
-    6,
+    143,
+    113,
+    77,
+    47,
+    32,
+    7,
     4,
     3,
-    0,
+    1,
     0
   ]
 }

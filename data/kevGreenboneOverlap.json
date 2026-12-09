@@ -1,13 +1,13 @@
 {
   "available": true,
-  "kevTotal": 6333,
-  "otherTotal": 75650,
-  "both": 1916,
-  "kevOnly": 4417,
-  "otherOnly": 73734,
+  "kevTotal": 6348,
+  "otherTotal": 75651,
+  "both": 1918,
+  "kevOnly": 4430,
+  "otherOnly": 73733,
   "stats": [
     {
-      "number": "30.3%",
+      "number": "30.2%",
       "desc": "of KEVs have an OpenVAS NASL"
     },
     {
@@ -15,16 +15,16 @@
       "desc": "of OpenVAS NASL CVEs are in KEVs"
     }
   ],
-  "greenboneTotal": 75650,
-  "greenboneOnly": 73734,
+  "greenboneTotal": 75651,
+  "greenboneOnly": 73733,
   "labels": [
     "KEVs only",
     "Both",
     "OpenVAS only"
   ],
   "data": [
-    4417,
-    1916,
-    73734
+    4430,
+    1918,
+    73733
   ]
 }
