@@ -1,10 +1,10 @@
 {
   "available": true,
   "fireTotal": 647,
-  "otherTotal": 5007,
+  "otherTotal": 5019,
   "both": 268,
   "fireOnly": 379,
-  "otherOnly": 4739,
+  "otherOnly": 4751,
   "stats": [
     {
       "number": "647",
@@ -15,7 +15,7 @@
       "desc": "In both FIRE and Nuclei"
     },
     {
-      "number": "5,007",
+      "number": "5,019",
       "desc": "Nuclei catalog"
     }
   ],
@@ -27,6 +27,6 @@
   "data": [
     379,
     268,
-    4739
+    4751
   ]
 }
