@@ -1,17 +1,17 @@
 {
   "available": true,
-  "fireTotal": 647,
+  "fireTotal": 650,
   "otherTotal": 3263,
-  "both": 240,
-  "fireOnly": 407,
-  "otherOnly": 3023,
+  "both": 242,
+  "fireOnly": 408,
+  "otherOnly": 3021,
   "stats": [
     {
-      "number": "647",
+      "number": "650",
       "desc": "FIRE vulnerabilities"
     },
     {
-      "number": "240",
+      "number": "242",
       "desc": "In both FIRE and Metasploit"
     },
     {
@@ -25,8 +25,8 @@
     "Metasploit only"
   ],
   "data": [
-    407,
-    240,
-    3023
+    408,
+    242,
+    3021
   ]
 }

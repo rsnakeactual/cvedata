@@ -1,21 +1,21 @@
 {
   "available": true,
-  "fireTotal": 647,
-  "kevTotal": 1821,
-  "both": 445,
+  "fireTotal": 650,
+  "kevTotal": 1825,
+  "both": 448,
   "fireOnly": 202,
-  "kevOnly": 1376,
+  "kevOnly": 1377,
   "stats": [
     {
-      "number": "647",
+      "number": "650",
       "desc": "FIRE vulnerabilities"
     },
     {
-      "number": "445",
+      "number": "448",
       "desc": "In both FIRE and CISA KEV"
     },
     {
-      "number": "1,821",
+      "number": "1,825",
       "desc": "CISA KEV catalog"
     }
   ]

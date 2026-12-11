@@ -1,13 +1,13 @@
 {
   "available": true,
-  "fireTotal": 647,
+  "fireTotal": 650,
   "otherTotal": 138,
   "both": 94,
-  "fireOnly": 553,
+  "fireOnly": 556,
   "otherOnly": 44,
   "stats": [
     {
-      "number": "647",
+      "number": "650",
       "desc": "FIRE vulnerabilities"
     },
     {
@@ -25,7 +25,7 @@
     "DBIR only"
   ],
   "data": [
-    553,
+    556,
     94,
     44
   ]

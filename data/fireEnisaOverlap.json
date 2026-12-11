@@ -1,13 +1,13 @@
 {
   "available": true,
-  "fireTotal": 647,
+  "fireTotal": 650,
   "otherTotal": 39,
   "both": 26,
-  "fireOnly": 621,
+  "fireOnly": 624,
   "otherOnly": 13,
   "stats": [
     {
-      "number": "647",
+      "number": "650",
       "desc": "FIRE vulnerabilities"
     },
     {
@@ -25,7 +25,7 @@
     "ENISA only"
   ],
   "data": [
-    621,
+    624,
     26,
     13
   ]

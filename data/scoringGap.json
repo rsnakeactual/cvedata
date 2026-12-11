@@ -111,17 +111,17 @@
     },
     {
       "year": "2026",
-      "pct": 86.7
+      "pct": 86.6
     }
   ],
   "stats": [
     {
-      "number": "14,109",
+      "number": "14,672",
       "isAccent": true,
       "desc": "Unscored CVEs in 2026,  NVD backlog varies by year"
     },
     {
-      "number": "13.3%",
+      "number": "13.4%",
       "isAccent": false,
       "desc": "Of 2026 CVEs had no severity score — 2.5% unscored in 1999"
     }

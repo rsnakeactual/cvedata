@@ -1,21 +1,21 @@
 {
   "available": true,
-  "fireTotal": 647,
-  "otherTotal": 1866,
-  "both": 446,
+  "fireTotal": 650,
+  "otherTotal": 1870,
+  "both": 449,
   "fireOnly": 201,
-  "otherOnly": 1420,
+  "otherOnly": 1421,
   "stats": [
     {
-      "number": "647",
+      "number": "650",
       "desc": "FIRE vulnerabilities"
     },
     {
-      "number": "446",
+      "number": "449",
       "desc": "In both FIRE and EUVD KEV"
     },
     {
-      "number": "1,866",
+      "number": "1,870",
       "desc": "EUVD KEV catalog"
     }
   ],
@@ -26,7 +26,7 @@
   ],
   "data": [
     201,
-    446,
-    1420
+    449,
+    1421
   ]
 }

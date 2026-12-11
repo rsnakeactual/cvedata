@@ -1,13 +1,13 @@
 {
   "available": true,
-  "fireTotal": 647,
+  "fireTotal": 650,
   "otherTotal": 25,
   "both": 21,
-  "fireOnly": 626,
+  "fireOnly": 629,
   "otherOnly": 4,
   "stats": [
     {
-      "number": "647",
+      "number": "650",
       "desc": "FIRE vulnerabilities"
     },
     {
@@ -25,7 +25,7 @@
     "Mandiant only"
   ],
   "data": [
-    626,
+    629,
     21,
     4
   ]
