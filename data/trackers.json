@@ -8,17 +8,17 @@
     },
     {
       "name": "EPSS Critical (≥0.9)",
-      "value": 870,
+      "value": 806,
       "color": "#F97316"
     },
     {
       "name": "VulnCheck KEV",
-      "value": 6339,
+      "value": 6353,
       "color": "#EAB308"
     },
     {
       "name": "CISA KEV",
-      "value": 1825,
+      "value": 1826,
       "color": "#DC2626"
     },
     {
@@ -68,25 +68,25 @@
         "Ivanti",
         "Cisco",
         "Zohocorp",
-        "Atlassian",
         "Dlink",
+        "Atlassian",
         "Vmware",
         "Fortinet",
-        "Solarwinds"
+        "Aladdin"
       ],
       "data": [
-        82,
-        80,
-        42,
-        34,
+        75,
+        69,
+        39,
         32,
-        23,
+        32,
+        21,
         20,
-        17,
         16,
-        14,
+        16,
+        13,
         12,
-        10
+        9
       ]
     },
     "VulnCheck KEV": {
@@ -106,7 +106,7 @@
       ],
       "data": [
         711,
-        163,
+        165,
         154,
         142,
         129,

@@ -50,29 +50,29 @@
     122,
     143,
     227,
-    273,
+    274,
     312,
-    418,
-    564,
+    419,
+    565,
     514,
     619,
-    755,
-    702,
-    1033
+    756,
+    703,
+    1042
   ],
-  "total": 6420,
+  "total": 6434,
   "stats": [
     {
       "number": "27",
       "desc": "The oldest vulnerability in the KEVs catalog is 27 years old."
     },
     {
-      "number": "6,420",
+      "number": "6,434",
       "desc": "KEVs in catalog"
     },
     {
       "number": "2026",
-      "desc": "Peak year (1,033 KEVs assigned)"
+      "desc": "Peak year (1,042 KEVs assigned)"
     }
   ]
 }

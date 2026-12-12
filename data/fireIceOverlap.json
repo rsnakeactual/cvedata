@@ -1,10 +1,10 @@
 {
   "available": true,
   "fireTotal": 650,
-  "otherTotal": 6420,
+  "otherTotal": 6434,
   "both": 551,
   "fireOnly": 99,
-  "otherOnly": 5869,
+  "otherOnly": 5883,
   "stats": [
     {
       "number": "650",
@@ -15,7 +15,7 @@
       "desc": "In both FIRE and ICE (combined)"
     },
     {
-      "number": "6,420",
+      "number": "6,434",
       "desc": "ICE (combined) catalog"
     }
   ],
@@ -27,6 +27,6 @@
   "data": [
     99,
     551,
-    5869
+    5883
   ]
 }
