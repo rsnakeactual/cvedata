@@ -1,10 +1,10 @@
 {
   "available": true,
   "fireTotal": 650,
-  "otherTotal": 138,
+  "otherTotal": 139,
   "both": 61,
   "fireOnly": 589,
-  "otherOnly": 77,
+  "otherOnly": 78,
   "stats": [
     {
       "number": "650",
@@ -15,7 +15,7 @@
       "desc": "In both FIRE and Beazley Security"
     },
     {
-      "number": "138",
+      "number": "139",
       "desc": "Beazley Security catalog"
     }
   ],
@@ -27,6 +27,6 @@
   "data": [
     589,
     61,
-    77
+    78
   ]
 }
