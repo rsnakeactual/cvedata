@@ -8,12 +8,12 @@
     },
     {
       "name": "EPSS Critical (≥0.9)",
-      "value": 806,
+      "value": 805,
       "color": "#F97316"
     },
     {
       "name": "VulnCheck KEV",
-      "value": 6358,
+      "value": 6379,
       "color": "#EAB308"
     },
     {
