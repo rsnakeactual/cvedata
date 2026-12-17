@@ -52,29 +52,29 @@ window.__KEV_OVERRIDES = {
       122,
       143,
       228,
-      274,
+      275,
       315,
-      423,
+      424,
       573,
-      518,
+      520,
       621,
-      757,
-      706,
-      1071
+      759,
+      707,
+      1085
     ],
-    "total": 6489,
+    "total": 6510,
     "stats": [
       {
         "number": "27",
         "desc": "The oldest vulnerability in the KEVs catalog is 27 years old."
       },
       {
-        "number": "6,489",
+        "number": "6,510",
         "desc": "KEVs in catalog"
       },
       {
         "number": "2026",
-        "desc": "Peak year (1,071 KEVs assigned)"
+        "desc": "Peak year (1,085 KEVs assigned)"
       }
     ]
   },
@@ -95,28 +95,28 @@ window.__KEV_OVERRIDES = {
     "data": [
       436,
       129,
-      108,
-      103,
-      96,
+      110,
+      104,
+      97,
       52,
-      50,
+      51,
       45,
       38,
-      5858
+      5874
     ],
-    "kevTotal": 6489,
-    "naCount": 2630,
+    "kevTotal": 6510,
+    "naCount": 2632,
     "stats": [
       {
         "number": "436",
         "desc": "Largest vendor bucket: Microsoft"
       },
       {
-        "number": "5,858",
+        "number": "5,874",
         "desc": "Other: vendors beyond top 9, plus CVEs without CNA vendor"
       },
       {
-        "number": "2,630",
+        "number": "2,632",
         "desc": "KEVs missing from CVElist or without CNA vendor field"
       }
     ]
@@ -132,53 +132,53 @@ window.__KEV_OVERRIDES = {
     ],
     "nvd": {
       "data": [
-        2415,
-        2664,
-        1179,
+        2420,
+        2671,
+        1184,
         41,
-        190
+        194
       ],
-      "total": 6489
+      "total": 6510
     },
     "euvd": {
       "data": [
-        2415,
-        2664,
-        1179,
+        2420,
+        2671,
+        1184,
         41,
-        184
+        187
       ],
-      "total": 6483
+      "total": 6503
     },
     "cnvd": {
       "data": [
         742,
-        858,
+        860,
         316,
         5,
         8
       ],
-      "total": 1929
+      "total": 1931
     },
     "jvn": {
       "data": [
-        1982,
-        2199,
-        970,
+        1983,
+        2206,
+        973,
         32,
         8
       ],
-      "total": 5191
+      "total": 5202
     },
     "bdu": {
       "data": [
-        1136,
-        1334,
-        395,
+        1139,
+        1335,
+        397,
         13,
-        41
+        44
       ],
-      "total": 2919
+      "total": 2928
     }
   },
   "kevCwe": {
@@ -210,16 +210,16 @@ window.__KEV_OVERRIDES = {
       "CWE-98",
       "CWE-843",
       "CWE-266",
+      "CWE-122",
       "CWE-120",
       "CWE-611",
-      "CWE-122",
       "CWE-59",
       "CWE-798",
       "CWE-73",
       "CWE-125",
-      "CWE-23",
-      "CWE-601",
       "CWE-639",
+      "CWE-601",
+      "CWE-23",
       "CWE-190",
       "CWE-1336",
       "CWE-352",
@@ -227,8 +227,8 @@ window.__KEV_OVERRIDES = {
       "CWE-95",
       "CWE-693",
       "CWE-506",
-      "CWE-290",
       "CWE-285",
+      "CWE-290",
       "CWE-400",
       "CWE-1188",
       "CWE-552",
@@ -260,10 +260,10 @@ window.__KEV_OVERRIDES = {
       "CWE-276",
       "CWE-822",
       "CWE-912",
+      "CWE-303",
       "CWE-754",
       "CWE-420",
       "CWE-707",
-      "CWE-303",
       "CWE-640",
       "CWE-703",
       "CWE-338",
@@ -302,10 +302,10 @@ window.__KEV_OVERRIDES = {
       "CWE-620",
       "CWE-359",
       "CWE-178",
+      "CWE-648",
       "CWE-364",
       "CWE-281",
       "CWE-1390",
-      "CWE-648",
       "CWE-441",
       "CWE-436",
       "CWE-1220",
@@ -346,6 +346,7 @@ window.__KEV_OVERRIDES = {
       "CWE-15",
       "CWE-791",
       "CWE-219",
+      "CWE-1394",
       "CWE-75",
       "CWE-538",
       "CWE-428",
@@ -447,7 +448,6 @@ window.__KEV_OVERRIDES = {
       "CWE-1258",
       "CWE-316",
       "CWE-126",
-      "CWE-1394",
       "CWE-115",
       "CWE-838",
       "CWE-31",
@@ -461,16 +461,16 @@ window.__KEV_OVERRIDES = {
       "CWE-248"
     ],
     "data": [
-      344,
+      346,
       340,
       322,
-      316,
-      233,
-      222,
+      318,
+      234,
+      224,
       216,
       174,
-      151,
-      137,
+      155,
+      139,
       133,
       132,
       128,
@@ -479,28 +479,28 @@ window.__KEV_OVERRIDES = {
       102,
       93,
       92,
-      63,
+      64,
       62,
-      61,
+      62,
       59,
       50,
       46,
       42,
       41,
       32,
-      31,
+      32,
       31,
       31,
       30,
       30,
       28,
+      27,
       26,
       26,
       25,
-      25,
+      22,
       21,
-      21,
-      18,
+      19,
       18,
       18,
       18,
@@ -537,12 +537,12 @@ window.__KEV_OVERRIDES = {
       7,
       7,
       7,
+      7,
       6,
       6,
       6,
       6,
       6,
-      6,
       5,
       5,
       5,
@@ -629,7 +629,7 @@ window.__KEV_OVERRIDES = {
       2,
       2,
       2,
-      1,
+      2,
       1,
       1,
       1,
@@ -764,16 +764,16 @@ window.__KEV_OVERRIDES = {
       "CWE-98: Improper Control of Filename for Include/Require Statement in PHP Program ('PHP Remote File Inclusion')",
       "CWE-843: Access of Resource Using Incompatible Type ('Type Confusion')",
       "CWE-266: Incorrect Privilege Assignment",
+      "CWE-122: Heap-based Buffer Overflow",
       "CWE-120: Buffer Copy without Checking Size of Input ('Classic Buffer Overflow')",
       "CWE-611: Improper Restriction of XML External Entity Reference",
-      "CWE-122: Heap-based Buffer Overflow",
       "CWE-59: Improper Link Resolution Before File Access ('Link Following')",
       "CWE-798: Use of Hard-coded Credentials",
       "CWE-73: External Control of File Name or Path",
       "CWE-125: Out-of-bounds Read",
-      "CWE-23: Relative Path Traversal",
-      "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
       "CWE-639: Authorization Bypass Through User-Controlled Key",
+      "CWE-601: URL Redirection to Untrusted Site ('Open Redirect')",
+      "CWE-23: Relative Path Traversal",
       "CWE-190: Integer Overflow or Wraparound",
       "CWE-1336: Improper Neutralization of Special Elements Used in a Template Engine",
       "CWE-352: Cross-Site Request Forgery (CSRF)",
@@ -781,8 +781,8 @@ window.__KEV_OVERRIDES = {
       "CWE-95: Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection')",
       "CWE-693: Protection Mechanism Failure",
       "CWE-506: Embedded Malicious Code",
-      "CWE-290: Authentication Bypass by Spoofing",
       "CWE-285: Improper Authorization",
+      "CWE-290: Authentication Bypass by Spoofing",
       "CWE-400: Uncontrolled Resource Consumption",
       "CWE-1188: Initialization of a Resource with an Insecure Default",
       "CWE-552: Files or Directories Accessible to External Parties",
@@ -814,10 +814,10 @@ window.__KEV_OVERRIDES = {
       "CWE-276: Incorrect Default Permissions",
       "CWE-822: Untrusted Pointer Dereference",
       "CWE-912: Hidden Functionality",
+      "CWE-303: Incorrect Implementation of Authentication Algorithm",
       "CWE-754: Improper Check for Unusual or Exceptional Conditions",
       "CWE-420: Unprotected Alternate Channel",
       "CWE-707: Improper Neutralization",
-      "CWE-303: Incorrect Implementation of Authentication Algorithm",
       "CWE-640: Weak Password Recovery Mechanism for Forgotten Password",
       "CWE-703: Improper Check or Handling of Exceptional Conditions",
       "CWE-338: Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)",
@@ -856,10 +856,10 @@ window.__KEV_OVERRIDES = {
       "CWE-620: Unverified Password Change",
       "CWE-359: Exposure of Private Personal Information to an Unauthorized Actor",
       "CWE-178: Improper Handling of Case Sensitivity",
+      "CWE-648: Incorrect Use of Privileged APIs",
       "CWE-364: Signal Handler Race Condition",
       "CWE-281: Improper Preservation of Permissions",
       "CWE-1390: Weak Authentication",
-      "CWE-648: Incorrect Use of Privileged APIs",
       "CWE-441: Unintended Proxy or Intermediary ('Confused Deputy')",
       "CWE-436: Interpretation Conflict",
       "CWE-1220: Insufficient Granularity of Access Control",
@@ -900,6 +900,7 @@ window.__KEV_OVERRIDES = {
       "CWE-15: External Control of System or Configuration Setting",
       "CWE-791: Incomplete Filtering of Special Elements",
       "CWE-219: Storage of File with Sensitive Data Under Web Root",
+      "CWE-1394: Use of Default Cryptographic Key",
       "CWE-75: Failure to Sanitize Special Elements into a Different Plane (Special Element Injection)",
       "CWE-538: Insertion of Sensitive Information into Externally-Accessible File or Directory",
       "CWE-428: Unquoted Search Path or Element",
@@ -1001,7 +1002,6 @@ window.__KEV_OVERRIDES = {
       "CWE-1258: Exposure of Sensitive System Information Due to Uncleared Debug Information",
       "CWE-316: Cleartext Storage of Sensitive Information in Memory",
       "CWE-126: Buffer Over-read",
-      "CWE-1394: Use of Default Cryptographic Key",
       "CWE-115: Misinterpretation of Input",
       "CWE-838: Inappropriate Encoding for Output Context",
       "CWE-31: Path Traversal: 'dir\\..\\..\\filename'",
@@ -1045,16 +1045,16 @@ window.__KEV_OVERRIDES = {
       "CWE-476 (MITRE #5)"
     ],
     "data": [
-      344,
+      346,
       340,
       322,
-      316,
-      233,
-      222,
+      318,
+      234,
+      224,
       216,
       174,
-      151,
-      137,
+      155,
+      139,
       133,
       132,
       128,
@@ -1135,12 +1135,12 @@ window.__KEV_OVERRIDES = {
       "A03: Software Supply Chain Failures"
     ],
     "data": [
-      1701,
-      1143,
+      1707,
+      1149,
       464,
-      434,
+      436,
       222,
-      52,
+      53,
       39,
       35,
       10,
@@ -1191,9 +1191,9 @@ window.__KEV_OVERRIDES = {
         "Physical"
       ],
       "data": [
-        4985,
-        106,
-        636,
+        5000,
+        107,
+        637,
         11
       ]
     },
@@ -1203,7 +1203,7 @@ window.__KEV_OVERRIDES = {
         "High"
       ],
       "data": [
-        5299,
+        5316,
         439
       ]
     },
@@ -1214,9 +1214,9 @@ window.__KEV_OVERRIDES = {
         "High"
       ],
       "data": [
-        4335,
-        1170,
-        233
+        4343,
+        1178,
+        234
       ]
     },
     "ui": {
@@ -1225,8 +1225,8 @@ window.__KEV_OVERRIDES = {
         "Required"
       ],
       "data": [
-        4734,
-        1004
+        4749,
+        1006
       ]
     },
     "scope": {
@@ -1235,8 +1235,8 @@ window.__KEV_OVERRIDES = {
         "Changed"
       ],
       "data": [
-        4679,
-        1059
+        4694,
+        1061
       ]
     },
     "confidentiality": {
@@ -1247,8 +1247,8 @@ window.__KEV_OVERRIDES = {
       ],
       "data": [
         418,
-        835,
-        4485
+        837,
+        4500
       ]
     },
     "integrity": {
@@ -1258,9 +1258,9 @@ window.__KEV_OVERRIDES = {
         "High"
       ],
       "data": [
-        1066,
-        838,
-        3834
+        1070,
+        840,
+        3845
       ]
     },
     "availability": {
@@ -1270,9 +1270,9 @@ window.__KEV_OVERRIDES = {
         "High"
       ],
       "data": [
-        1569,
-        433,
-        3736
+        1575,
+        435,
+        3745
       ]
     }
   },
@@ -1284,8 +1284,8 @@ window.__KEV_OVERRIDES = {
         "Other vectors"
       ],
       "data": [
-        1534,
-        4204
+        1537,
+        4218
       ],
       "topVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
     },
@@ -1407,114 +1407,114 @@ window.__KEV_OVERRIDES = {
       "1.00"
     ],
     "data": [
-      1253,
-      609,
-      383,
-      277,
-      183,
-      139,
-      112,
+      1255,
+      616,
+      386,
+      276,
+      185,
+      137,
+      113,
       100,
       89,
       83,
-      87,
-      56,
-      69,
+      85,
+      57,
+      70,
       50,
       50,
       54,
       50,
       33,
       51,
-      32,
-      39,
+      31,
+      40,
       45,
-      43,
-      37,
-      26,
-      28,
-      28,
-      29,
-      33,
-      28,
-      32,
-      16,
-      35,
-      31,
-      30,
-      21,
-      28,
-      30,
-      27,
-      31,
-      33,
-      27,
-      20,
-      38,
-      23,
-      23,
-      18,
-      22,
-      31,
-      19,
-      20,
-      29,
-      19,
+      42,
       36,
-      17,
       27,
+      28,
+      30,
+      28,
+      34,
+      28,
+      31,
+      16,
+      34,
+      33,
+      30,
+      20,
+      27,
+      30,
+      26,
+      33,
+      33,
+      27,
+      22,
+      37,
+      23,
+      23,
+      19,
+      20,
+      33,
+      20,
+      20,
+      29,
+      19,
+      35,
+      16,
+      28,
       21,
       20,
       18,
       27,
-      19,
-      21,
-      21,
+      17,
+      24,
+      20,
       35,
       23,
       18,
-      19,
+      20,
       26,
       24,
       33,
       25,
       25,
-      35,
-      29,
-      39,
-      32,
       34,
-      32,
-      36,
-      20,
-      33,
-      23,
       27,
-      41,
-      45,
-      42,
-      43,
-      38,
+      39,
       33,
+      33,
+      34,
+      38,
+      20,
+      32,
+      23,
+      29,
+      40,
+      45,
+      43,
+      46,
+      37,
+      32,
       29,
       42,
-      35,
-      33,
-      45,
+      34,
+      36,
+      43,
       37,
-      41,
+      42,
       52,
-      64,
-      80,
+      63,
+      81,
       275,
       0
     ],
-    "matched": 6469,
-    "totalKev": 6489,
+    "matched": 6488,
+    "totalKev": 6510,
     "stats": [
       {
-        "number": "6,469",
-        "desc": "KEVs with EPSS scores (of 6489)"
+        "number": "6,488",
+        "desc": "KEVs with EPSS scores (of 6510)"
       },
       {
         "number": "0.00–0.01",
@@ -1526,12 +1526,88 @@ window.__KEV_OVERRIDES = {
     "available": true,
     "points": [
       {
-        "x": 9.8,
-        "y": 5.861000000000001
+        "x": 7.5,
+        "y": 1.1900000000000002
+      },
+      {
+        "x": 7.8,
+        "y": 1.1039999999999999
+      },
+      {
+        "x": 9.6,
+        "y": 0.857
+      },
+      {
+        "x": 10,
+        "y": 0.44
+      },
+      {
+        "x": 9.1,
+        "y": 99.225
+      },
+      {
+        "x": 9.1,
+        "y": 0.315
+      },
+      {
+        "x": 9.1,
+        "y": 0.367
+      },
+      {
+        "x": 6.5,
+        "y": 2.248
+      },
+      {
+        "x": 6.1,
+        "y": 0.6479999999999999
+      },
+      {
+        "x": 7.6,
+        "y": 97.396
+      },
+      {
+        "x": 6.1,
+        "y": 3.895
+      },
+      {
+        "x": 10,
+        "y": 0.771
       },
       {
         "x": 9.8,
-        "y": 20.709
+        "y": 2.456
+      },
+      {
+        "x": 6.1,
+        "y": 0.968
+      },
+      {
+        "x": 5.3,
+        "y": 2.348
+      },
+      {
+        "x": 5.3,
+        "y": 5.883
+      },
+      {
+        "x": 9.8,
+        "y": 94.87400000000001
+      },
+      {
+        "x": 9.8,
+        "y": 2.469
+      },
+      {
+        "x": 7.5,
+        "y": 76.908
+      },
+      {
+        "x": 9.8,
+        "y": 26.456000000000003
+      },
+      {
+        "x": 9.8,
+        "y": 85.24000000000001
       },
       {
         "x": 9.1,
@@ -1547,11 +1623,11 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.8,
-        "y": 0.6649999999999999
+        "y": 0.668
       },
       {
         "x": 9.8,
-        "y": 99.992
+        "y": 99.98599999999999
       },
       {
         "x": 9.8,
@@ -1567,7 +1643,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.3,
-        "y": 23.785
+        "y": 30.281999999999996
       },
       {
         "x": 9.8,
@@ -1575,11 +1651,11 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.9,
-        "y": 32.436
+        "y": 37.149
       },
       {
         "x": 8.8,
-        "y": 2.527
+        "y": 2.53
       },
       {
         "x": 7.5,
@@ -1591,15 +1667,15 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 53.249
+        "y": 55.588
       },
       {
         "x": 8.6,
-        "y": 40.193
+        "y": 39.686
       },
       {
         "x": 8.6,
-        "y": 38.507000000000005
+        "y": 39.579
       },
       {
         "x": 9.8,
@@ -1699,7 +1775,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.9,
-        "y": 12.579
+        "y": 12.274000000000001
       },
       {
         "x": 8.6,
@@ -1731,7 +1807,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.8,
-        "y": 6.800000000000001
+        "y": 6.834
       },
       {
         "x": 9.8,
@@ -2163,7 +2239,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.8,
-        "y": 60.150000000000006
+        "y": 61.694
       },
       {
         "x": 8.6,
@@ -2203,7 +2279,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 5.3,
-        "y": 35.096
+        "y": 42.53
       },
       {
         "x": 5.9,
@@ -2351,7 +2427,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 97.469
+        "y": 98.441
       },
       {
         "x": 10,
@@ -2459,7 +2535,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.1,
-        "y": 71.658
+        "y": 77.892
       },
       {
         "x": 10,
@@ -2571,7 +2647,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.8,
-        "y": 56.128
+        "y": 61.563
       },
       {
         "x": 7.8,
@@ -2811,7 +2887,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.2,
-        "y": 88.015
+        "y": 87.764
       },
       {
         "x": 9.8,
@@ -2863,7 +2939,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 5.3,
-        "y": 74.939
+        "y": 75.276
       },
       {
         "x": 7.5,
@@ -3007,7 +3083,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9,
-        "y": 99.682
+        "y": 99.726
       },
       {
         "x": 7.5,
@@ -3159,11 +3235,11 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 6.5,
-        "y": 87.90599999999999
+        "y": 86.863
       },
       {
         "x": 9.9,
-        "y": 73.83
+        "y": 72.116
       },
       {
         "x": 9.8,
@@ -3355,7 +3431,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 60.74699999999999
+        "y": 60.536
       },
       {
         "x": 7.8,
@@ -3495,7 +3571,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.1,
-        "y": 27.775
+        "y": 28.266000000000002
       },
       {
         "x": 9.8,
@@ -3535,7 +3611,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 6.5,
-        "y": 62.27
+        "y": 48.26
       },
       {
         "x": 9.8,
@@ -3623,31 +3699,31 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 10,
-        "y": 3.879
+        "y": 3.8539999999999996
       },
       {
         "x": 7.8,
-        "y": 2.2159999999999997
+        "y": 2.313
       },
       {
         "x": 5.5,
-        "y": 2.035
+        "y": 2.1239999999999997
       },
       {
         "x": 7.8,
-        "y": 3.8899999999999997
+        "y": 4.258
       },
       {
         "x": 4.6,
-        "y": 1.994
+        "y": 1.952
       },
       {
         "x": 7,
-        "y": 2.391
+        "y": 2.41
       },
       {
         "x": 7,
-        "y": 30.391000000000002
+        "y": 32.875
       },
       {
         "x": 9.8,
@@ -4007,7 +4083,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.3,
-        "y": 0.709
+        "y": 0.715
       },
       {
         "x": 9.8,
@@ -4207,7 +4283,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.2,
-        "y": 54.056000000000004
+        "y": 56.887
       },
       {
         "x": 8.4,
@@ -4507,7 +4583,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 60.833000000000006
+        "y": 66.448
       },
       {
         "x": 8.1,
@@ -5107,7 +5183,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.8,
-        "y": 22.192999999999998
+        "y": 21.768
       },
       {
         "x": 5.5,
@@ -5307,11 +5383,11 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.3,
-        "y": 12.011
+        "y": 12.107
       },
       {
         "x": 7.8,
-        "y": 10.766
+        "y": 10.853
       },
       {
         "x": 8.8,
@@ -5319,7 +5395,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.8,
-        "y": 5.563
+        "y": 5.609
       },
       {
         "x": 7.8,
@@ -5355,7 +5431,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.8,
-        "y": 76.937
+        "y": 78.061
       },
       {
         "x": 8.8,
@@ -5487,11 +5563,11 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8,
-        "y": 99.97
+        "y": 99.979
       },
       {
         "x": 8.8,
-        "y": 99.96199999999999
+        "y": 99.97399999999999
       },
       {
         "x": 8.8,
@@ -6959,7 +7035,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.4,
-        "y": 72.708
+        "y": 72.641
       },
       {
         "x": 7.5,
@@ -7163,7 +7239,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 25.469
+        "y": 25.279
       },
       {
         "x": 7.8,
@@ -7491,7 +7567,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.3,
-        "y": 98.176
+        "y": 98.405
       },
       {
         "x": 7.5,
@@ -7671,7 +7747,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.8,
-        "y": 91.737
+        "y": 92.779
       },
       {
         "x": 7.8,
@@ -8255,7 +8331,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9,
-        "y": 99.99
+        "y": 99.994
       },
       {
         "x": 9.8,
@@ -8271,7 +8347,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.8,
-        "y": 99.955
+        "y": 99.983
       },
       {
         "x": 8.8,
@@ -8303,7 +8379,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 6.6,
-        "y": 99.78200000000001
+        "y": 99.895
       },
       {
         "x": 7.8,
@@ -8419,15 +8495,15 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.1,
-        "y": 99.996
+        "y": 99.998
       },
       {
         "x": 7.8,
-        "y": 93.651
+        "y": 93.42
       },
       {
         "x": 7.8,
-        "y": 99.876
+        "y": 99.912
       },
       {
         "x": 7,
@@ -8459,7 +8535,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.8,
-        "y": 95.762
+        "y": 95.57600000000001
       },
       {
         "x": 7.8,
@@ -8851,19 +8927,15 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 2.456
-      },
-      {
-        "x": 9.1,
-        "y": 0.367
+        "y": 1.406
       },
       {
         "x": 9.3,
         "y": 0.504
       },
       {
-        "x": 9.1,
-        "y": 0.315
+        "x": 6.8,
+        "y": 0.23600000000000002
       },
       {
         "x": 9.8,
@@ -8899,11 +8971,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9,
-        "y": 0.434
-      },
-      {
-        "x": 7.6,
-        "y": 97.396
+        "y": 1.549
       },
       {
         "x": 10,
@@ -8912,6 +8980,10 @@ window.__KEV_OVERRIDES = {
       {
         "x": 7.5,
         "y": 0.32399999999999995
+      },
+      {
+        "x": 7.5,
+        "y": 0.46299999999999997
       },
       {
         "x": 9.8,
@@ -8923,31 +8995,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 5.3,
-        "y": 5.883
-      },
-      {
-        "x": 6.5,
-        "y": 2.248
-      },
-      {
-        "x": 6.1,
-        "y": 0.6479999999999999
-      },
-      {
-        "x": 10,
-        "y": 0.771
-      },
-      {
-        "x": 6.1,
-        "y": 3.895
-      },
-      {
-        "x": 5.3,
         "y": 28.265
-      },
-      {
-        "x": 9.1,
-        "y": 99.225
       },
       {
         "x": 6.1,
@@ -8980,18 +9028,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 9.8,
         "y": 82.32199999999999
-      },
-      {
-        "x": 9.8,
-        "y": 94.87400000000001
-      },
-      {
-        "x": 5.3,
-        "y": 2.348
-      },
-      {
-        "x": 6.1,
-        "y": 0.968
       },
       {
         "x": 9.1,
@@ -9099,7 +9135,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 4.3,
-        "y": 0.639
+        "y": 0.657
       },
       {
         "x": 7.5,
@@ -9275,7 +9311,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 10,
-        "y": 80.74
+        "y": 80.298
       },
       {
         "x": 6.3,
@@ -9287,7 +9323,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 4.3,
-        "y": 0.638
+        "y": 0.661
       },
       {
         "x": 9.3,
@@ -9347,7 +9383,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8,
-        "y": 1.134
+        "y": 1.11
       },
       {
         "x": 7.2,
@@ -9639,7 +9675,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 36.237
+        "y": 42.587
       },
       {
         "x": 5,
@@ -10059,7 +10095,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 5.4,
-        "y": 0.8380000000000001
+        "y": 0.855
       },
       {
         "x": 7.2,
@@ -10483,7 +10519,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 5.4,
-        "y": 0.876
+        "y": 0.894
       },
       {
         "x": 9,
@@ -10495,7 +10531,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 47.371
+        "y": 48.02
       },
       {
         "x": 6.6,
@@ -10563,7 +10599,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.5,
-        "y": 84.244
+        "y": 84.641
       },
       {
         "x": 2.6,
@@ -10620,10 +10656,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 5,
         "y": 4.331
-      },
-      {
-        "x": 6.8,
-        "y": 0.23600000000000002
       },
       {
         "x": 10,
@@ -10867,7 +10899,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 3.5450000000000004
+        "y": 3.75
       },
       {
         "x": 9.8,
@@ -10879,7 +10911,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 2.771
+        "y": 2.77
       },
       {
         "x": 7.5,
@@ -11375,7 +11407,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.5,
-        "y": 45.979
+        "y": 46.449
       },
       {
         "x": 7.8,
@@ -11439,7 +11471,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 2.718
+        "y": 2.717
       },
       {
         "x": 2.8,
@@ -11463,7 +11495,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.1,
-        "y": 0.8330000000000001
+        "y": 0.849
       },
       {
         "x": 5.3,
@@ -11771,7 +11803,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 0.525
+        "y": 0.5349999999999999
       },
       {
         "x": 7.5,
@@ -11823,11 +11855,11 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.5,
-        "y": 0.455
+        "y": 0.464
       },
       {
         "x": 5.9,
-        "y": 94.44399999999999
+        "y": 94.451
       },
       {
         "x": 6.8,
@@ -11835,7 +11867,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 6.5,
-        "y": 99.884
+        "y": 99.831
       },
       {
         "x": 5.4,
@@ -11919,7 +11951,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.9,
-        "y": 1.659
+        "y": 1.699
       },
       {
         "x": 9.8,
@@ -12391,7 +12423,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 5.3,
-        "y": 1.162
+        "y": 1.246
       },
       {
         "x": 5.9,
@@ -12419,7 +12451,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.1,
-        "y": 0.5780000000000001
+        "y": 2.0740000000000003
       },
       {
         "x": 9.8,
@@ -12611,7 +12643,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.8,
-        "y": 0.498
+        "y": 0.502
       },
       {
         "x": 6.3,
@@ -12918,10 +12950,6 @@ window.__KEV_OVERRIDES = {
         "y": 1.17
       },
       {
-        "x": 8.1,
-        "y": 33.593
-      },
-      {
         "x": 9.9,
         "y": 3.161
       },
@@ -12991,10 +13019,6 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 5.045
-      },
-      {
-        "x": 9.8,
         "y": 29.578
       },
       {
@@ -13023,7 +13047,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 96.795
+        "y": 96.702
       },
       {
         "x": 9.8,
@@ -13394,10 +13418,6 @@ window.__KEV_OVERRIDES = {
         "y": 33.078
       },
       {
-        "x": 8.8,
-        "y": 4.7829999999999995
-      },
-      {
         "x": 7.5,
         "y": 1.7919999999999998
       },
@@ -13416,10 +13436,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 8.8,
         "y": 19.056
-      },
-      {
-        "x": 7.5,
-        "y": 6.315999999999999
       },
       {
         "x": 9.8,
@@ -13706,10 +13722,6 @@ window.__KEV_OVERRIDES = {
         "y": 96.92699999999999
       },
       {
-        "x": 5.3,
-        "y": 0.991
-      },
-      {
         "x": 6.3,
         "y": 3.6700000000000004
       },
@@ -13786,10 +13798,6 @@ window.__KEV_OVERRIDES = {
         "y": 0.365
       },
       {
-        "x": 9,
-        "y": 30.477999999999998
-      },
-      {
         "x": 9.8,
         "y": 0.622
       },
@@ -13824,10 +13832,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 7.1,
         "y": 1.2970000000000002
-      },
-      {
-        "x": 9.8,
-        "y": 40.627
       },
       {
         "x": 9.1,
@@ -14126,10 +14130,6 @@ window.__KEV_OVERRIDES = {
         "y": 16.844
       },
       {
-        "x": 9.8,
-        "y": 48.71
-      },
-      {
         "x": 7.5,
         "y": 3.573
       },
@@ -14204,10 +14204,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 7.5,
         "y": 47.199000000000005
-      },
-      {
-        "x": 5.3,
-        "y": 38.212
       },
       {
         "x": 7.3,
@@ -14295,7 +14291,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 19.563
+        "y": 20.269000000000002
       },
       {
         "x": 9.8,
@@ -14370,10 +14366,6 @@ window.__KEV_OVERRIDES = {
         "y": 76.67500000000001
       },
       {
-        "x": 9.3,
-        "y": 68.45
-      },
-      {
         "x": 9.8,
         "y": 41.443000000000005
       },
@@ -14387,7 +14379,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 3.9469999999999996
+        "y": 4.227
       },
       {
         "x": 9.8,
@@ -14399,7 +14391,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.9,
-        "y": 43.913000000000004
+        "y": 45.15
       },
       {
         "x": 3.7,
@@ -14430,10 +14422,6 @@ window.__KEV_OVERRIDES = {
         "y": 45.719
       },
       {
-        "x": 9.8,
-        "y": 5.299
-      },
-      {
         "x": 8.8,
         "y": 28.511999999999997
       },
@@ -14446,24 +14434,8 @@ window.__KEV_OVERRIDES = {
         "y": 0.538
       },
       {
-        "x": 7.3,
-        "y": 5.13
-      },
-      {
-        "x": 9.8,
-        "y": 2.302
-      },
-      {
-        "x": 9.8,
-        "y": 5.74
-      },
-      {
         "x": 9.8,
         "y": 56.084999999999994
-      },
-      {
-        "x": 6.3,
-        "y": 2.388
       },
       {
         "x": 6.5,
@@ -14498,10 +14470,6 @@ window.__KEV_OVERRIDES = {
         "y": 51.571
       },
       {
-        "x": 9.8,
-        "y": 2.1399999999999997
-      },
-      {
         "x": 8.1,
         "y": 3.9219999999999997
       },
@@ -14514,112 +14482,20 @@ window.__KEV_OVERRIDES = {
         "y": 0.584
       },
       {
-        "x": 7.3,
-        "y": 36.747
-      },
-      {
         "x": 9.8,
         "y": 21.842
-      },
-      {
-        "x": 9.8,
-        "y": 33.068999999999996
-      },
-      {
-        "x": 9.8,
-        "y": 9.044
-      },
-      {
-        "x": 9.8,
-        "y": 8.785
-      },
-      {
-        "x": 9.8,
-        "y": 13.450000000000001
-      },
-      {
-        "x": 9.8,
-        "y": 25.936999999999998
-      },
-      {
-        "x": 9.8,
-        "y": 7.811999999999999
-      },
-      {
-        "x": 9.8,
-        "y": 78.70899999999999
-      },
-      {
-        "x": 9.8,
-        "y": 42.551
-      },
-      {
-        "x": 9.8,
-        "y": 96.453
-      },
-      {
-        "x": 9.8,
-        "y": 78.62400000000001
-      },
-      {
-        "x": 9.8,
-        "y": 14.783
-      },
-      {
-        "x": 5.3,
-        "y": 48.772999999999996
-      },
-      {
-        "x": 9.8,
-        "y": 50.224000000000004
-      },
-      {
-        "x": 9.8,
-        "y": 74.232
       },
       {
         "x": 9.8,
         "y": 68.57600000000001
       },
       {
-        "x": 7.5,
-        "y": 16.269
-      },
-      {
-        "x": 7.5,
-        "y": 83.042
-      },
-      {
-        "x": 9.8,
-        "y": 90.339
-      },
-      {
-        "x": 6.3,
-        "y": 86.489
-      },
-      {
-        "x": 7.5,
-        "y": 46.693
-      },
-      {
         "x": 10,
         "y": 98.82600000000001
       },
       {
-        "x": 7.3,
-        "y": 32.895
-      },
-      {
         "x": 9.8,
         "y": 83.063
-      },
-      {
-        "x": 5.3,
-        "y": 32.028
-      },
-      {
-        "x": 9.8,
-        "y": 59.413000000000004
       },
       {
         "x": 9.8,
@@ -14663,59 +14539,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 1.6680000000000001
-      },
-      {
-        "x": 9.8,
-        "y": 2.771
-      },
-      {
-        "x": 9.8,
-        "y": 2.771
-      },
-      {
-        "x": 9.8,
-        "y": 2.771
-      },
-      {
-        "x": 9.8,
-        "y": 13.699
-      },
-      {
-        "x": 9.8,
-        "y": 2.8729999999999998
-      },
-      {
-        "x": 7.8,
-        "y": 1.229
-      },
-      {
-        "x": 9.8,
         "y": 0.766
-      },
-      {
-        "x": 6.3,
-        "y": 4.909
-      },
-      {
-        "x": 7.5,
-        "y": 69.266
-      },
-      {
-        "x": 5.3,
-        "y": 74.771
-      },
-      {
-        "x": 6.3,
-        "y": 3.321
-      },
-      {
-        "x": 7.5,
-        "y": 4.048
-      },
-      {
-        "x": 9.8,
-        "y": 0.5519999999999999
       },
       {
         "x": 9.8,
@@ -14734,10 +14558,6 @@ window.__KEV_OVERRIDES = {
         "y": 90.851
       },
       {
-        "x": 8.8,
-        "y": 25.135
-      },
-      {
         "x": 5.3,
         "y": 29.481
       },
@@ -14746,16 +14566,8 @@ window.__KEV_OVERRIDES = {
         "y": 7.913
       },
       {
-        "x": 9.8,
-        "y": 99.82600000000001
-      },
-      {
         "x": 9.1,
         "y": 51.724000000000004
-      },
-      {
-        "x": 9.8,
-        "y": 94.425
       },
       {
         "x": 8,
@@ -14779,15 +14591,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 49.992
-      },
-      {
-        "x": 9.8,
         "y": 72.143
-      },
-      {
-        "x": 7.7,
-        "y": 21.173000000000002
       },
       {
         "x": 9.8,
@@ -14796,10 +14600,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 8.6,
         "y": 14.616999999999999
-      },
-      {
-        "x": 9.8,
-        "y": 95.086
       },
       {
         "x": 7.3,
@@ -14812,10 +14612,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 7.5,
         "y": 18.970000000000002
-      },
-      {
-        "x": 8.1,
-        "y": 97.543
       },
       {
         "x": 8.1,
@@ -14839,10 +14635,6 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 92.472
-      },
-      {
-        "x": 9.8,
         "y": 69.013
       },
       {
@@ -14856,10 +14648,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 9.8,
         "y": 94.135
-      },
-      {
-        "x": 9.9,
-        "y": 9.685
       },
       {
         "x": 9.8,
@@ -14975,7 +14763,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.4,
-        "y": 14.987
+        "y": 14.182
       },
       {
         "x": 9.8,
@@ -15006,20 +14794,12 @@ window.__KEV_OVERRIDES = {
         "y": 89.378
       },
       {
-        "x": 8.8,
-        "y": 16.519000000000002
-      },
-      {
         "x": 7.5,
         "y": 55.574
       },
       {
         "x": 7.5,
         "y": 1.67
-      },
-      {
-        "x": 9.8,
-        "y": 28.050000000000004
       },
       {
         "x": 9.8,
@@ -15034,20 +14814,284 @@ window.__KEV_OVERRIDES = {
         "y": 32.493
       },
       {
-        "x": 2.7,
-        "y": 6.294
+        "x": 9.8,
+        "y": 40.627
+      },
+      {
+        "x": 8.1,
+        "y": 33.593
       },
       {
         "x": 9.8,
         "y": 3.456
       },
       {
+        "x": 9.8,
+        "y": 78.70899999999999
+      },
+      {
+        "x": 9.8,
+        "y": 42.551
+      },
+      {
+        "x": 7.3,
+        "y": 36.747
+      },
+      {
+        "x": 7.5,
+        "y": 6.315999999999999
+      },
+      {
+        "x": 9.8,
+        "y": 50.224000000000004
+      },
+      {
+        "x": 9.3,
+        "y": 68.45
+      },
+      {
+        "x": 9.8,
+        "y": 33.068999999999996
+      },
+      {
+        "x": 5.3,
+        "y": 48.772999999999996
+      },
+      {
+        "x": 9.8,
+        "y": 5.045
+      },
+      {
+        "x": 9.8,
+        "y": 9.044
+      },
+      {
+        "x": 9.8,
+        "y": 8.785
+      },
+      {
+        "x": 9.8,
+        "y": 13.450000000000001
+      },
+      {
+        "x": 9.8,
+        "y": 25.936999999999998
+      },
+      {
+        "x": 9.8,
+        "y": 7.811999999999999
+      },
+      {
+        "x": 9.8,
+        "y": 74.232
+      },
+      {
+        "x": 9.8,
+        "y": 96.453
+      },
+      {
+        "x": 9.8,
+        "y": 92.472
+      },
+      {
+        "x": 9.8,
+        "y": 6.821000000000001
+      },
+      {
+        "x": 9.8,
+        "y": 78.62400000000001
+      },
+      {
+        "x": 8.8,
+        "y": 25.135
+      },
+      {
+        "x": 9.8,
+        "y": 49.992
+      },
+      {
+        "x": 7.5,
+        "y": 16.269
+      },
+      {
+        "x": 7.5,
+        "y": 83.042
+      },
+      {
+        "x": 9.8,
+        "y": 14.783
+      },
+      {
+        "x": 9.8,
+        "y": 95.086
+      },
+      {
+        "x": 5.3,
+        "y": 38.212
+      },
+      {
+        "x": 8.1,
+        "y": 97.543
+      },
+      {
+        "x": 6.3,
+        "y": 86.489
+      },
+      {
+        "x": 7.5,
+        "y": 46.693
+      },
+      {
+        "x": 2.7,
+        "y": 6.294
+      },
+      {
+        "x": 8.8,
+        "y": 16.519000000000002
+      },
+      {
+        "x": 9.8,
+        "y": 48.71
+      },
+      {
+        "x": 9.8,
+        "y": 90.339
+      },
+      {
+        "x": 7.3,
+        "y": 32.895
+      },
+      {
+        "x": 5.3,
+        "y": 0.991
+      },
+      {
+        "x": 5.3,
+        "y": 33.666000000000004
+      },
+      {
+        "x": 9.8,
+        "y": 59.413000000000004
+      },
+      {
+        "x": 9.8,
+        "y": 2.2319999999999998
+      },
+      {
+        "x": 9,
+        "y": 30.477999999999998
+      },
+      {
+        "x": 9.8,
+        "y": 2.1399999999999997
+      },
+      {
+        "x": 8.1,
+        "y": 0.8089999999999999
+      },
+      {
+        "x": 8.8,
+        "y": 86.48400000000001
+      },
+      {
+        "x": 7.5,
+        "y": 69.266
+      },
+      {
+        "x": 9.8,
+        "y": 2.302
+      },
+      {
+        "x": 9.8,
+        "y": 1.6680000000000001
+      },
+      {
+        "x": 5.3,
+        "y": 74.771
+      },
+      {
+        "x": 9.8,
+        "y": 99.82600000000001
+      },
+      {
+        "x": 9.8,
+        "y": 2.77
+      },
+      {
+        "x": 9.8,
+        "y": 2.77
+      },
+      {
+        "x": 9.8,
+        "y": 2.77
+      },
+      {
+        "x": 9.8,
+        "y": 13.48
+      },
+      {
+        "x": 6.3,
+        "y": 3.321
+      },
+      {
+        "x": 7.8,
+        "y": 1.229
+      },
+      {
         "x": 6.5,
         "y": 0.49100000000000005
       },
       {
+        "x": 6.3,
+        "y": 4.909
+      },
+      {
+        "x": 9.8,
+        "y": 94.425
+      },
+      {
+        "x": 9.9,
+        "y": 9.685
+      },
+      {
+        "x": 7.7,
+        "y": 21.173000000000002
+      },
+      {
+        "x": 7.3,
+        "y": 5.13
+      },
+      {
+        "x": 7.5,
+        "y": 4.048
+      },
+      {
+        "x": 9.8,
+        "y": 5.74
+      },
+      {
+        "x": 9.8,
+        "y": 0.5519999999999999
+      },
+      {
+        "x": 6.3,
+        "y": 2.388
+      },
+      {
+        "x": 9.8,
+        "y": 28.050000000000004
+      },
+      {
         "x": 9.8,
         "y": 3.628
+      },
+      {
+        "x": 9.8,
+        "y": 2.8729999999999998
+      },
+      {
+        "x": 8.8,
+        "y": 4.7829999999999995
       },
       {
         "x": 5.5,
@@ -15059,7 +15103,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 6.5,
-        "y": 31.790000000000003
+        "y": 33.550000000000004
       },
       {
         "x": 9.3,
@@ -15187,7 +15231,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 4.3,
-        "y": 0.638
+        "y": 0.661
       },
       {
         "x": 10,
@@ -15391,7 +15435,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 4.3,
-        "y": 0.808
+        "y": 0.8240000000000001
       },
       {
         "x": 6.3,
@@ -15535,11 +15579,11 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 4.3,
-        "y": 0.45799999999999996
+        "y": 0.471
       },
       {
         "x": 8,
-        "y": 76.169
+        "y": 77.962
       },
       {
         "x": 7.5,
@@ -15767,7 +15811,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.8,
-        "y": 6.252000000000001
+        "y": 6.819999999999999
       },
       {
         "x": 8.8,
@@ -15783,7 +15827,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.5,
-        "y": 98.48400000000001
+        "y": 98.518
       },
       {
         "x": 5.5,
@@ -15887,7 +15931,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 6.8,
-        "y": 23.342
+        "y": 23.262
       },
       {
         "x": 9.8,
@@ -15979,7 +16023,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.5,
-        "y": 2.331
+        "y": 2.351
       },
       {
         "x": 9.3,
@@ -16299,7 +16343,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 4.3,
-        "y": 0.638
+        "y": 0.661
       },
       {
         "x": 8.8,
@@ -16315,7 +16359,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.5,
-        "y": 80.00500000000001
+        "y": 79.747
       },
       {
         "x": 9.3,
@@ -16423,7 +16467,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.1,
-        "y": 0.483
+        "y": 0.48700000000000004
       },
       {
         "x": 8.8,
@@ -17107,7 +17151,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 21.839
+        "y": 21.502
       },
       {
         "x": 7.5,
@@ -17207,7 +17251,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 2.718
+        "y": 2.717
       },
       {
         "x": 9.8,
@@ -17503,7 +17547,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.6,
-        "y": 79.917
+        "y": 81.176
       },
       {
         "x": 7.1,
@@ -17711,7 +17755,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 6.5,
-        "y": 93.497
+        "y": 92.039
       },
       {
         "x": 8.8,
@@ -17799,7 +17843,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.5,
-        "y": 0.48
+        "y": 0.48900000000000005
       },
       {
         "x": 6.5,
@@ -17903,7 +17947,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.1,
-        "y": 0.8330000000000001
+        "y": 0.849
       },
       {
         "x": 8.1,
@@ -18239,7 +18283,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 0.9530000000000001
+        "y": 0.9900000000000001
       },
       {
         "x": 7.8,
@@ -18336,10 +18380,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 7.8,
         "y": 63.846000000000004
-      },
-      {
-        "x": 7.5,
-        "y": 61.026
       },
       {
         "x": 10,
@@ -18447,7 +18487,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.5,
-        "y": 60.656
+        "y": 61.263
       },
       {
         "x": 9.8,
@@ -18842,10 +18882,6 @@ window.__KEV_OVERRIDES = {
         "y": 34.424
       },
       {
-        "x": 7.5,
-        "y": 15.966
-      },
-      {
         "x": 6.8,
         "y": 27.805999999999997
       },
@@ -18919,7 +18955,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 6.1,
-        "y": 1.308
+        "y": 1.302
       },
       {
         "x": 8,
@@ -18948,10 +18984,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 7.5,
         "y": 5.448
-      },
-      {
-        "x": 7.2,
-        "y": 42.03
       },
       {
         "x": 8.8,
@@ -19099,10 +19131,6 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.8,
-        "y": 42.14
-      },
-      {
-        "x": 8.8,
         "y": 0.395
       },
       {
@@ -19222,10 +19250,6 @@ window.__KEV_OVERRIDES = {
         "y": 22.292
       },
       {
-        "x": 7.5,
-        "y": 55.079
-      },
-      {
         "x": 9.8,
         "y": 22.372
       },
@@ -19311,7 +19335,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.5,
-        "y": 0.7969999999999999
+        "y": 2.539
       },
       {
         "x": 6.5,
@@ -19578,10 +19602,6 @@ window.__KEV_OVERRIDES = {
         "y": 76.857
       },
       {
-        "x": 9.8,
-        "y": 3.882
-      },
-      {
         "x": 9.1,
         "y": 24.256
       },
@@ -19599,15 +19619,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 82.784
-      },
-      {
-        "x": 9.8,
         "y": 91.304
-      },
-      {
-        "x": 9.8,
-        "y": 57.702
       },
       {
         "x": 9.8,
@@ -19636,10 +19648,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 9.8,
         "y": 56.386
-      },
-      {
-        "x": 9.8,
-        "y": 74.449
       },
       {
         "x": 9.8,
@@ -19696,10 +19704,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 7.5,
         "y": 13.733999999999998
-      },
-      {
-        "x": 9.8,
-        "y": 88.057
       },
       {
         "x": 9.8,
@@ -19772,10 +19776,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 9.8,
         "y": 84.75200000000001
-      },
-      {
-        "x": 9.8,
-        "y": 5.19
       },
       {
         "x": 9.8,
@@ -19923,7 +19923,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 5.3,
-        "y": 0.367
+        "y": 0.8170000000000001
       },
       {
         "x": 7.3,
@@ -19932,10 +19932,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 9.8,
         "y": 2.6630000000000003
-      },
-      {
-        "x": 8.8,
-        "y": 70.575
       },
       {
         "x": 8.1,
@@ -19948,10 +19944,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 9.8,
         "y": 3.241
-      },
-      {
-        "x": 7.4,
-        "y": 1.0670000000000002
       },
       {
         "x": 9.8,
@@ -19978,10 +19970,6 @@ window.__KEV_OVERRIDES = {
         "y": 75.955
       },
       {
-        "x": 6.3,
-        "y": 93.49
-      },
-      {
         "x": 9.8,
         "y": 9.685
       },
@@ -19991,7 +19979,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 1.093
+        "y": 3.293
       },
       {
         "x": 9.8,
@@ -20016,14 +20004,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 9.8,
         "y": 40.353
-      },
-      {
-        "x": 7.2,
-        "y": 22.644000000000002
-      },
-      {
-        "x": 9.8,
-        "y": 69.89
       },
       {
         "x": 8.6,
@@ -20058,20 +20038,8 @@ window.__KEV_OVERRIDES = {
         "y": 0.659
       },
       {
-        "x": 7.3,
-        "y": 15.740000000000002
-      },
-      {
-        "x": 6.3,
-        "y": 4.734
-      },
-      {
         "x": 9.8,
         "y": 2.153
-      },
-      {
-        "x": 9.8,
-        "y": 1.225
       },
       {
         "x": 6.5,
@@ -20094,24 +20062,12 @@ window.__KEV_OVERRIDES = {
         "y": 0.457
       },
       {
-        "x": 7.5,
-        "y": 72.90299999999999
-      },
-      {
         "x": 9.8,
         "y": 0.922
       },
       {
-        "x": 9.8,
-        "y": 80.464
-      },
-      {
         "x": 7.5,
         "y": 1.315
-      },
-      {
-        "x": 9.9,
-        "y": 7.743
       },
       {
         "x": 10,
@@ -20131,115 +20087,15 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 2.9499999999999997
-      },
-      {
-        "x": 9.8,
-        "y": 0.386
-      },
-      {
-        "x": 9.8,
-        "y": 81.899
-      },
-      {
-        "x": 8.8,
-        "y": 78.278
-      },
-      {
-        "x": 9.8,
-        "y": 39.544000000000004
-      },
-      {
-        "x": 9.8,
-        "y": 42.962
+        "y": 11.213
       },
       {
         "x": 6.1,
         "y": 75.742
       },
       {
-        "x": 9.8,
-        "y": 49.939
-      },
-      {
-        "x": 7.5,
-        "y": 11.337
-      },
-      {
-        "x": 9.8,
-        "y": 44.37
-      },
-      {
-        "x": 9.8,
-        "y": 47.83
-      },
-      {
-        "x": 9.8,
-        "y": 10.825
-      },
-      {
-        "x": 9.8,
-        "y": 60.11300000000001
-      },
-      {
-        "x": 9.8,
-        "y": 12.559000000000001
-      },
-      {
-        "x": 9.8,
-        "y": 17.152
-      },
-      {
-        "x": 9.8,
-        "y": 13.270999999999999
-      },
-      {
-        "x": 7.5,
-        "y": 77.944
-      },
-      {
-        "x": 9.8,
-        "y": 25.372
-      },
-      {
-        "x": 5.5,
-        "y": 2.685
-      },
-      {
-        "x": 6.5,
-        "y": 10.834000000000001
-      },
-      {
-        "x": 8.8,
-        "y": 1.329
-      },
-      {
-        "x": 9.8,
-        "y": 92.061
-      },
-      {
-        "x": 9.8,
-        "y": 98.57900000000001
-      },
-      {
-        "x": 9.8,
-        "y": 24.365000000000002
-      },
-      {
-        "x": 5.3,
-        "y": 14.033999999999999
-      },
-      {
-        "x": 5.3,
-        "y": 0.9520000000000001
-      },
-      {
         "x": 5.3,
         "y": 1.243
-      },
-      {
-        "x": 8.6,
-        "y": 24.723
       },
       {
         "x": 9.8,
@@ -20266,44 +20122,12 @@ window.__KEV_OVERRIDES = {
         "y": 0.659
       },
       {
-        "x": 9.8,
-        "y": 37.835
-      },
-      {
-        "x": 9.8,
-        "y": 89.119
-      },
-      {
         "x": 8.8,
         "y": 99.265
       },
       {
-        "x": 9.8,
-        "y": 60.586
-      },
-      {
-        "x": 9.8,
-        "y": 82.08
-      },
-      {
-        "x": 9.8,
-        "y": 30.403999999999996
-      },
-      {
-        "x": 9.8,
-        "y": 11.562999999999999
-      },
-      {
-        "x": 7.5,
-        "y": 0.40099999999999997
-      },
-      {
         "x": 4.9,
         "y": 0.424
-      },
-      {
-        "x": 5.3,
-        "y": 40.461000000000006
       },
       {
         "x": 9.8,
@@ -20328,14 +20152,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 9.8,
         "y": 97.82
-      },
-      {
-        "x": 8.8,
-        "y": 36.634
-      },
-      {
-        "x": 7.5,
-        "y": 3.375
       },
       {
         "x": 9.8,
@@ -20384,10 +20200,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 9.8,
         "y": 85.911
-      },
-      {
-        "x": 8.6,
-        "y": 64.205
       },
       {
         "x": 9.8,
@@ -20447,7 +20259,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 81.911
+        "y": 82.037
       },
       {
         "x": 9.8,
@@ -20507,10 +20319,6 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.5,
-        "y": 15.726
-      },
-      {
-        "x": 7.5,
         "y": 89.967
       },
       {
@@ -20564,10 +20372,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 7.3,
         "y": 2.2089999999999996
-      },
-      {
-        "x": 8.8,
-        "y": 6.345000000000001
       },
       {
         "x": 7.5,
@@ -20634,20 +20438,12 @@ window.__KEV_OVERRIDES = {
         "y": 2.0660000000000003
       },
       {
-        "x": 9.1,
-        "y": 3.036
-      },
-      {
         "x": 9.4,
         "y": 1.367
       },
       {
         "x": 8.4,
         "y": 22.935
-      },
-      {
-        "x": 7.5,
-        "y": 74.565
       },
       {
         "x": 10,
@@ -20668,10 +20464,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 8.8,
         "y": 1.403
-      },
-      {
-        "x": 7.5,
-        "y": 3.36
       },
       {
         "x": 9.8,
@@ -20695,7 +20487,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.8,
-        "y": 92.245
+        "y": 92.341
       },
       {
         "x": 8.4,
@@ -20718,20 +20510,288 @@ window.__KEV_OVERRIDES = {
         "y": 3.084
       },
       {
-        "x": 8.8,
-        "y": 1.794
-      },
-      {
         "x": 6.4,
         "y": 0.411
       },
       {
+        "x": 7.4,
+        "y": 0.492
+      },
+      {
         "x": 9.8,
-        "y": 22.174
+        "y": 98.57900000000001
+      },
+      {
+        "x": 9.8,
+        "y": 81.899
+      },
+      {
+        "x": 9.8,
+        "y": 39.544000000000004
+      },
+      {
+        "x": 9.8,
+        "y": 42.962
+      },
+      {
+        "x": 8.8,
+        "y": 36.634
+      },
+      {
+        "x": 8.8,
+        "y": 78.278
+      },
+      {
+        "x": 9.8,
+        "y": 44.37
+      },
+      {
+        "x": 7.5,
+        "y": 15.966
+      },
+      {
+        "x": 9.8,
+        "y": 49.939
+      },
+      {
+        "x": 7.5,
+        "y": 11.337
+      },
+      {
+        "x": 7.5,
+        "y": 55.079
+      },
+      {
+        "x": 9.8,
+        "y": 82.784
+      },
+      {
+        "x": 9.8,
+        "y": 57.702
+      },
+      {
+        "x": 9.8,
+        "y": 74.449
+      },
+      {
+        "x": 6.5,
+        "y": 10.834000000000001
+      },
+      {
+        "x": 9.8,
+        "y": 88.057
+      },
+      {
+        "x": 9.8,
+        "y": 47.83
+      },
+      {
+        "x": 9.8,
+        "y": 10.825
+      },
+      {
+        "x": 9.8,
+        "y": 13.270999999999999
+      },
+      {
+        "x": 9.8,
+        "y": 60.11300000000001
+      },
+      {
+        "x": 9.8,
+        "y": 12.559000000000001
+      },
+      {
+        "x": 9.8,
+        "y": 25.372
+      },
+      {
+        "x": 8.8,
+        "y": 1.329
+      },
+      {
+        "x": 9.8,
+        "y": 92.061
+      },
+      {
+        "x": 5.5,
+        "y": 2.685
+      },
+      {
+        "x": 8.6,
+        "y": 64.205
+      },
+      {
+        "x": 9.8,
+        "y": 17.152
+      },
+      {
+        "x": 7.2,
+        "y": 42.03
+      },
+      {
+        "x": 7.5,
+        "y": 3.375
+      },
+      {
+        "x": 7.5,
+        "y": 77.944
+      },
+      {
+        "x": 9.8,
+        "y": 5.19
+      },
+      {
+        "x": 7.2,
+        "y": 22.644000000000002
+      },
+      {
+        "x": 6.3,
+        "y": 92.458
+      },
+      {
+        "x": 8.6,
+        "y": 24.723
+      },
+      {
+        "x": 7.5,
+        "y": 3.36
+      },
+      {
+        "x": 9.8,
+        "y": 69.89
+      },
+      {
+        "x": 5.3,
+        "y": 14.033999999999999
+      },
+      {
+        "x": 5.3,
+        "y": 0.9520000000000001
+      },
+      {
+        "x": 9.8,
+        "y": 24.365000000000002
       },
       {
         "x": 7.4,
-        "y": 0.492
+        "y": 1.0670000000000002
+      },
+      {
+        "x": 8.8,
+        "y": 0.388
+      },
+      {
+        "x": 8.8,
+        "y": 78.408
+      },
+      {
+        "x": 8.8,
+        "y": 1.794
+      },
+      {
+        "x": 8.8,
+        "y": 42.14
+      },
+      {
+        "x": 7.5,
+        "y": 61.026
+      },
+      {
+        "x": 9.8,
+        "y": 80.464
+      },
+      {
+        "x": 8.8,
+        "y": 70.575
+      },
+      {
+        "x": 6.5,
+        "y": 0.382
+      },
+      {
+        "x": 8.1,
+        "y": 0.893
+      },
+      {
+        "x": 9.9,
+        "y": 7.743
+      },
+      {
+        "x": 9.8,
+        "y": 60.586
+      },
+      {
+        "x": 9.8,
+        "y": 89.119
+      },
+      {
+        "x": 9.8,
+        "y": 11.562999999999999
+      },
+      {
+        "x": 9.8,
+        "y": 37.835
+      },
+      {
+        "x": 9.8,
+        "y": 82.08
+      },
+      {
+        "x": 9.8,
+        "y": 30.403999999999996
+      },
+      {
+        "x": 9.1,
+        "y": 3.036
+      },
+      {
+        "x": 4.7,
+        "y": 20.479
+      },
+      {
+        "x": 7.5,
+        "y": 74.565
+      },
+      {
+        "x": 8.8,
+        "y": 6.345000000000001
+      },
+      {
+        "x": 9.8,
+        "y": 3.882
+      },
+      {
+        "x": 9.8,
+        "y": 0.386
+      },
+      {
+        "x": 5.3,
+        "y": 40.461000000000006
+      },
+      {
+        "x": 7.3,
+        "y": 15.740000000000002
+      },
+      {
+        "x": 6.3,
+        "y": 4.734
+      },
+      {
+        "x": 7.5,
+        "y": 0.40099999999999997
+      },
+      {
+        "x": 9.8,
+        "y": 1.225
+      },
+      {
+        "x": 7.5,
+        "y": 15.726
+      },
+      {
+        "x": 9.8,
+        "y": 22.174
       },
       {
         "x": 9.8,
@@ -21046,10 +21106,6 @@ window.__KEV_OVERRIDES = {
         "y": 15.472
       },
       {
-        "x": 10,
-        "y": 79.58800000000001
-      },
-      {
         "x": 7.5,
         "y": 1.49
       },
@@ -21143,7 +21199,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.8,
-        "y": 1.206
+        "y": 1.2590000000000001
       },
       {
         "x": 6.5,
@@ -21555,7 +21611,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 4.3,
-        "y": 0.728
+        "y": 0.754
       },
       {
         "x": 6.8,
@@ -21591,7 +21647,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9,
-        "y": 7.303999999999999
+        "y": 7.643999999999999
       },
       {
         "x": 9.8,
@@ -21831,7 +21887,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 4.3,
-        "y": 0.993
+        "y": 1.013
       },
       {
         "x": 4.7,
@@ -21908,10 +21964,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 5.4,
         "y": 0.61
-      },
-      {
-        "x": 10,
-        "y": 75.322
       },
       {
         "x": 7.5,
@@ -22010,10 +22062,6 @@ window.__KEV_OVERRIDES = {
         "y": 1.22
       },
       {
-        "x": 4.4,
-        "y": 38.927
-      },
-      {
         "x": 9.3,
         "y": 4.936999999999999
       },
@@ -22055,7 +22103,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 6.5,
-        "y": 0.796
+        "y": 0.8330000000000001
       },
       {
         "x": 6.5,
@@ -22219,7 +22267,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.5,
-        "y": 0.457
+        "y": 0.47400000000000003
       },
       {
         "x": 8.8,
@@ -22259,7 +22307,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.4,
-        "y": 47.144999999999996
+        "y": 49.230000000000004
       },
       {
         "x": 7.5,
@@ -22287,7 +22335,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 6.5,
-        "y": 0.327
+        "y": 0.33
       },
       {
         "x": 6.1,
@@ -22990,10 +23038,6 @@ window.__KEV_OVERRIDES = {
         "y": 2.847
       },
       {
-        "x": 8.1,
-        "y": 0.42300000000000004
-      },
-      {
         "x": 9.1,
         "y": 2.0789999999999997
       },
@@ -23307,7 +23351,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 6.8,
-        "y": 23.34
+        "y": 23.934
       },
       {
         "x": 6.4,
@@ -23379,7 +23423,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8,
-        "y": 4.3790000000000004
+        "y": 4.658
       },
       {
         "x": 9.8,
@@ -23463,7 +23507,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.8,
-        "y": 2.521
+        "y": 2.613
       },
       {
         "x": 7.8,
@@ -23699,7 +23743,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.8,
-        "y": 83.214
+        "y": 86.118
       },
       {
         "x": 3.7,
@@ -23987,7 +24031,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.8,
-        "y": 26.028000000000002
+        "y": 26.595999999999997
       },
       {
         "x": 9.8,
@@ -24087,7 +24131,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 1.771
+        "y": 1.813
       },
       {
         "x": 5.3,
@@ -24127,7 +24171,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 6.5,
-        "y": 23.331
+        "y": 23.52
       },
       {
         "x": 7.8,
@@ -24179,7 +24223,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 4.3790000000000004
+        "y": 4.932
       },
       {
         "x": 6.5,
@@ -24550,10 +24594,6 @@ window.__KEV_OVERRIDES = {
         "y": 37.781
       },
       {
-        "x": 5.3,
-        "y": 26.115
-      },
-      {
         "x": 8.8,
         "y": 85.129
       },
@@ -24695,7 +24735,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 0.5479999999999999
+        "y": 0.561
       },
       {
         "x": 8.8,
@@ -24740,10 +24780,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 9.1,
         "y": 4.9910000000000005
-      },
-      {
-        "x": 9.9,
-        "y": 31.4
       },
       {
         "x": 4.9,
@@ -24927,7 +24963,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 10.373000000000001
+        "y": 12.339
       },
       {
         "x": 7.8,
@@ -25007,7 +25043,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 73.583
+        "y": 74.13300000000001
       },
       {
         "x": 8.8,
@@ -25063,7 +25099,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 0.735
+        "y": 1.939
       },
       {
         "x": 10,
@@ -25092,10 +25128,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 9.8,
         "y": 96.001
-      },
-      {
-        "x": 8.5,
-        "y": 7.268
       },
       {
         "x": 9.8,
@@ -25174,10 +25206,6 @@ window.__KEV_OVERRIDES = {
         "y": 1.098
       },
       {
-        "x": 7.3,
-        "y": 3.334
-      },
-      {
         "x": 8.6,
         "y": 36.363
       },
@@ -25218,16 +25246,12 @@ window.__KEV_OVERRIDES = {
         "y": 3.15
       },
       {
-        "x": 5.9,
-        "y": 0.525
-      },
-      {
         "x": 7.5,
         "y": 33.672000000000004
       },
       {
         "x": 9.8,
-        "y": 10.16
+        "y": 26.412999999999997
       },
       {
         "x": 10,
@@ -25255,7 +25279,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 6.2,
-        "y": 5.416
+        "y": 5.800000000000001
       },
       {
         "x": 9.8,
@@ -25292,10 +25316,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 7.5,
         "y": 85.393
-      },
-      {
-        "x": 9.4,
-        "y": 37.639
       },
       {
         "x": 7.5,
@@ -25395,7 +25415,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.2,
-        "y": 30.846
+        "y": 31.068
       },
       {
         "x": 9.8,
@@ -25408,10 +25428,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 7.5,
         "y": 47.486
-      },
-      {
-        "x": 8.6,
-        "y": 48.134
       },
       {
         "x": 7.5,
@@ -25455,27 +25471,11 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.5,
-        "y": 7.005
-      },
-      {
-        "x": 7.5,
         "y": 7.666
       },
       {
         "x": 6.3,
         "y": 30.706
-      },
-      {
-        "x": 7.3,
-        "y": 3.959
-      },
-      {
-        "x": 6.5,
-        "y": 4.074
-      },
-      {
-        "x": 9.8,
-        "y": 11.939
       },
       {
         "x": 9.8,
@@ -25506,14 +25506,6 @@ window.__KEV_OVERRIDES = {
         "y": 4.473
       },
       {
-        "x": 9.8,
-        "y": 5.09
-      },
-      {
-        "x": 5.8,
-        "y": 37.673
-      },
-      {
         "x": 9.3,
         "y": 5.465
       },
@@ -25536,10 +25528,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 7.5,
         "y": 3.877
-      },
-      {
-        "x": 7.5,
-        "y": 8.746
       },
       {
         "x": 7.5,
@@ -25670,10 +25658,6 @@ window.__KEV_OVERRIDES = {
         "y": 4.439
       },
       {
-        "x": 8.8,
-        "y": 1.8960000000000001
-      },
-      {
         "x": 9.8,
         "y": 68.598
       },
@@ -25704,10 +25688,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 7.5,
         "y": 0.718
-      },
-      {
-        "x": 9.8,
-        "y": 3.174
       },
       {
         "x": 7.5,
@@ -25755,7 +25735,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 5.3,
-        "y": 0.9990000000000001
+        "y": 1.0699999999999998
       },
       {
         "x": 9.8,
@@ -25772,10 +25752,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 9.8,
         "y": 37.766
-      },
-      {
-        "x": 9.8,
-        "y": 34.577999999999996
       },
       {
         "x": 9.8,
@@ -25798,14 +25774,6 @@ window.__KEV_OVERRIDES = {
         "y": 21.722
       },
       {
-        "x": 6.3,
-        "y": 3.033
-      },
-      {
-        "x": 9.8,
-        "y": 6.792
-      },
-      {
         "x": 6.5,
         "y": 9.918000000000001
       },
@@ -25818,40 +25786,16 @@ window.__KEV_OVERRIDES = {
         "y": 2.21
       },
       {
-        "x": 9.8,
-        "y": 3.526
-      },
-      {
         "x": 6.1,
         "y": 1.038
-      },
-      {
-        "x": 9.9,
-        "y": 0.48
       },
       {
         "x": 9.1,
         "y": 0.44799999999999995
       },
       {
-        "x": 8.8,
-        "y": 0.49100000000000005
-      },
-      {
         "x": 6.3,
         "y": 19.994999999999997
-      },
-      {
-        "x": 10,
-        "y": 6.604
-      },
-      {
-        "x": 10,
-        "y": 1.3050000000000002
-      },
-      {
-        "x": 8,
-        "y": 84.968
       },
       {
         "x": 8.1,
@@ -25862,60 +25806,20 @@ window.__KEV_OVERRIDES = {
         "y": 0.5910000000000001
       },
       {
-        "x": 7.2,
-        "y": 1.534
-      },
-      {
         "x": 5.3,
-        "y": 0.462
-      },
-      {
-        "x": 7.5,
-        "y": 90.647
-      },
-      {
-        "x": 9.8,
-        "y": 60.141
+        "y": 0.922
       },
       {
         "x": 5,
         "y": 3.814
       },
       {
-        "x": 10,
-        "y": 58.99100000000001
-      },
-      {
-        "x": 9.8,
-        "y": 78.812
-      },
-      {
-        "x": 9.8,
-        "y": 72.8
-      },
-      {
         "x": 8.8,
         "y": 99.062
       },
       {
-        "x": 6.1,
-        "y": 23.461000000000002
-      },
-      {
-        "x": 9.8,
-        "y": 95.414
-      },
-      {
-        "x": 9.8,
-        "y": 88.144
-      },
-      {
         "x": 7.2,
         "y": 20.608
-      },
-      {
-        "x": 8.6,
-        "y": 91.34400000000001
       },
       {
         "x": 9.1,
@@ -25934,88 +25838,12 @@ window.__KEV_OVERRIDES = {
         "y": 28.477999999999998
       },
       {
-        "x": 9.8,
-        "y": 76.574
-      },
-      {
-        "x": 9.8,
-        "y": 13.05
-      },
-      {
-        "x": 9.8,
-        "y": 10.079
-      },
-      {
-        "x": 9.8,
-        "y": 9.127
-      },
-      {
-        "x": 9.8,
-        "y": 9.879
-      },
-      {
-        "x": 9.8,
-        "y": 75.521
-      },
-      {
-        "x": 9.8,
-        "y": 13.488
-      },
-      {
         "x": 6.1,
         "y": 82.11699999999999
       },
       {
-        "x": 5.3,
-        "y": 80.451
-      },
-      {
-        "x": 7.5,
-        "y": 7.879
-      },
-      {
-        "x": 9.8,
-        "y": 2.541
-      },
-      {
-        "x": 9.8,
-        "y": 99.78
-      },
-      {
-        "x": 9.8,
-        "y": 39.501
-      },
-      {
-        "x": 5.3,
-        "y": 2.036
-      },
-      {
         "x": 8.8,
         "y": 89.633
-      },
-      {
-        "x": 7.3,
-        "y": 61.814
-      },
-      {
-        "x": 6.5,
-        "y": 0.847
-      },
-      {
-        "x": 6.5,
-        "y": 1.0919999999999999
-      },
-      {
-        "x": 7.2,
-        "y": 84.307
-      },
-      {
-        "x": 7.2,
-        "y": 1.24
-      },
-      {
-        "x": 9.8,
-        "y": 9.887
       },
       {
         "x": 10,
@@ -26055,27 +25883,11 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 10,
-        "y": 1.095
+        "y": 1.29
       },
       {
         "x": 9.8,
         "y": 18.451
-      },
-      {
-        "x": 5.3,
-        "y": 1.276
-      },
-      {
-        "x": 9.8,
-        "y": 31.319999999999997
-      },
-      {
-        "x": 8.8,
-        "y": 3.952
-      },
-      {
-        "x": 10,
-        "y": 3.676
       },
       {
         "x": 9.8,
@@ -26092,10 +25904,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 7.5,
         "y": 19.867
-      },
-      {
-        "x": 8.8,
-        "y": 2.057
       },
       {
         "x": 9.9,
@@ -26131,10 +25939,6 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 98.751
-      },
-      {
-        "x": 9.8,
         "y": 65.575
       },
       {
@@ -26152,10 +25956,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 9.1,
         "y": 10.116
-      },
-      {
-        "x": 7.5,
-        "y": 6.555
       },
       {
         "x": 9.8,
@@ -26190,10 +25990,6 @@ window.__KEV_OVERRIDES = {
         "y": 15.247
       },
       {
-        "x": 9.8,
-        "y": 3.817
-      },
-      {
         "x": 8.6,
         "y": 3.1189999999999998
       },
@@ -26223,7 +26019,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 37.126
+        "y": 40.635
       },
       {
         "x": 9.8,
@@ -26244,18 +26040,6 @@ window.__KEV_OVERRIDES = {
       {
         "x": 9.1,
         "y": 50.993
-      },
-      {
-        "x": 8.8,
-        "y": 21.168
-      },
-      {
-        "x": 8.8,
-        "y": 43.338
-      },
-      {
-        "x": 9.8,
-        "y": 51.468
       },
       {
         "x": 9.8,
@@ -26283,7 +26067,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 56.382
+        "y": 60.879000000000005
       },
       {
         "x": 9.8,
@@ -26359,7 +26143,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 8.1,
-        "y": 72.539
+        "y": 71.965
       },
       {
         "x": 9.8,
@@ -26375,7 +26159,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 5.3,
-        "y": 14.181
+        "y": 14.846
       },
       {
         "x": 9.3,
@@ -26390,36 +26174,320 @@ window.__KEV_OVERRIDES = {
         "y": 36.893
       },
       {
-        "x": 8.8,
-        "y": 77.282
-      },
-      {
         "x": 9.8,
         "y": 53.295
-      },
-      {
-        "x": 9.1,
-        "y": 35.044
-      },
-      {
-        "x": 7.5,
-        "y": 0.46299999999999997
       },
       {
         "x": 10,
         "y": 94.415
       },
       {
-        "x": 7.7,
-        "y": 23.864
+        "x": 7.2,
+        "y": 1.534
       },
       {
         "x": 9.8,
         "y": 0.8630000000000001
       },
       {
+        "x": 9.9,
+        "y": 0.48
+      },
+      {
+        "x": 9.8,
+        "y": 95.414
+      },
+      {
+        "x": 7.5,
+        "y": 90.647
+      },
+      {
+        "x": 9.8,
+        "y": 60.141
+      },
+      {
+        "x": 9.8,
+        "y": 9.127
+      },
+      {
+        "x": 9.8,
+        "y": 9.879
+      },
+      {
+        "x": 9.8,
+        "y": 75.521
+      },
+      {
+        "x": 9.8,
+        "y": 13.488
+      },
+      {
+        "x": 7.5,
+        "y": 7.879
+      },
+      {
+        "x": 9.8,
+        "y": 13.05
+      },
+      {
+        "x": 9.8,
+        "y": 10.079
+      },
+      {
+        "x": 9.8,
+        "y": 98.751
+      },
+      {
+        "x": 6.1,
+        "y": 23.461000000000002
+      },
+      {
+        "x": 9.8,
+        "y": 78.812
+      },
+      {
+        "x": 9.8,
+        "y": 72.8
+      },
+      {
+        "x": 9.8,
+        "y": 88.144
+      },
+      {
+        "x": 8.6,
+        "y": 91.34400000000001
+      },
+      {
+        "x": 5.3,
+        "y": 80.451
+      },
+      {
+        "x": 8.6,
+        "y": 48.134
+      },
+      {
+        "x": 9.8,
+        "y": 11.939
+      },
+      {
+        "x": 9.8,
+        "y": 76.574
+      },
+      {
+        "x": 9.8,
+        "y": 99.78
+      },
+      {
+        "x": 7.5,
+        "y": 8.746
+      },
+      {
+        "x": 7.5,
+        "y": 6.555
+      },
+      {
+        "x": 7.3,
+        "y": 3.959
+      },
+      {
+        "x": 6.5,
+        "y": 4.074
+      },
+      {
+        "x": 9.8,
+        "y": 5.09
+      },
+      {
+        "x": 5.8,
+        "y": 37.673
+      },
+      {
+        "x": 9.4,
+        "y": 37.639
+      },
+      {
+        "x": 7.2,
+        "y": 84.307
+      },
+      {
+        "x": 7.2,
+        "y": 1.24
+      },
+      {
+        "x": 7.5,
+        "y": 7.005
+      },
+      {
+        "x": 5.3,
+        "y": 26.115
+      },
+      {
+        "x": 6.5,
+        "y": 0.847
+      },
+      {
+        "x": 6.5,
+        "y": 1.0919999999999999
+      },
+      {
+        "x": 5.3,
+        "y": 2.036
+      },
+      {
+        "x": 8.8,
+        "y": 21.168
+      },
+      {
+        "x": 8.8,
+        "y": 43.338
+      },
+      {
+        "x": 9.8,
+        "y": 39.501
+      },
+      {
+        "x": 9.8,
+        "y": 51.468
+      },
+      {
+        "x": 9.8,
+        "y": 3.817
+      },
+      {
+        "x": 9.8,
+        "y": 9.887
+      },
+      {
+        "x": 7.3,
+        "y": 61.814
+      },
+      {
+        "x": 7.3,
+        "y": 3.334
+      },
+      {
+        "x": 9.8,
+        "y": 34.577999999999996
+      },
+      {
+        "x": 6.5,
+        "y": 82.612
+      },
+      {
+        "x": 9.8,
+        "y": 3.526
+      },
+      {
+        "x": 7.7,
+        "y": 23.864
+      },
+      {
+        "x": 8.8,
+        "y": 1.8960000000000001
+      },
+      {
+        "x": 8.8,
+        "y": 0.49100000000000005
+      },
+      {
+        "x": 10,
+        "y": 1.3050000000000002
+      },
+      {
+        "x": 10,
+        "y": 79.58800000000001
+      },
+      {
+        "x": 10,
+        "y": 75.322
+      },
+      {
+        "x": 9.8,
+        "y": 3.174
+      },
+      {
+        "x": 9.9,
+        "y": 31.4
+      },
+      {
+        "x": 5.9,
+        "y": 0.525
+      },
+      {
+        "x": 4.4,
+        "y": 38.927
+      },
+      {
+        "x": 8,
+        "y": 84.968
+      },
+      {
+        "x": 8.1,
+        "y": 0.42300000000000004
+      },
+      {
+        "x": 6.5,
+        "y": 0.872
+      },
+      {
+        "x": 6.3,
+        "y": 1.155
+      },
+      {
+        "x": 8.8,
+        "y": 3.952
+      },
+      {
+        "x": 5.3,
+        "y": 1.366
+      },
+      {
+        "x": 10,
+        "y": 3.676
+      },
+      {
+        "x": 8.8,
+        "y": 2.057
+      },
+      {
+        "x": 9.8,
+        "y": 31.319999999999997
+      },
+      {
+        "x": 10,
+        "y": 58.99100000000001
+      },
+      {
+        "x": 6.3,
+        "y": 3.033
+      },
+      {
+        "x": 9.8,
+        "y": 6.792
+      },
+      {
+        "x": 9.8,
+        "y": 2.541
+      },
+      {
+        "x": 9.1,
+        "y": 35.044
+      },
+      {
+        "x": 8.8,
+        "y": 77.282
+      },
+      {
+        "x": 8.5,
+        "y": 7.268
+      },
+      {
         "x": 7.5,
         "y": 1.645
+      },
+      {
+        "x": 10,
+        "y": 6.604
       },
       {
         "x": 6.5,
@@ -26435,7 +26503,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 7.1,
-        "y": 0.7080000000000001
+        "y": 0.72
       },
       {
         "x": 9.8,
@@ -26547,7 +26615,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 4.3,
-        "y": 0.707
+        "y": 0.666
       },
       {
         "x": 5.4,
@@ -26707,7 +26775,7 @@ window.__KEV_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 64.18
+        "y": 64.425
       },
       {
         "x": 9.8,
@@ -26722,31 +26790,31 @@ window.__KEV_OVERRIDES = {
         "y": 86.655
       }
     ],
-    "count": 6299,
-    "totalKev": 6489
+    "count": 6316,
+    "totalKev": 6510
   },
   "kevCisaOverlap": {
     "available": true,
-    "kevTotal": 6489,
-    "otherTotal": 1828,
-    "both": 1828,
-    "kevOnly": 4661,
+    "kevTotal": 6510,
+    "otherTotal": 1850,
+    "both": 1850,
+    "kevOnly": 4660,
     "otherOnly": 0,
     "stats": [
       {
-        "number": "6,489",
+        "number": "6,510",
         "desc": "KEVs (combined catalog)"
       },
       {
-        "number": "1,828",
+        "number": "1,850",
         "desc": "In both KEVs and CISA KEV"
       },
       {
-        "number": "1,828",
+        "number": "1,850",
         "desc": "CISA KEV catalog"
       }
     ],
-    "cisaTotal": 1828,
+    "cisaTotal": 1850,
     "cisaOnly": 0,
     "labels": [
       "KEVs only",
@@ -26754,33 +26822,33 @@ window.__KEV_OVERRIDES = {
       "CISA KEV only"
     ],
     "data": [
-      4661,
-      1828,
+      4660,
+      1850,
       0
     ]
   },
   "kevVulncheckOverlap": {
     "available": true,
-    "kevTotal": 6489,
-    "otherTotal": 6408,
-    "both": 6408,
+    "kevTotal": 6510,
+    "otherTotal": 6429,
+    "both": 6429,
     "kevOnly": 81,
     "otherOnly": 0,
     "stats": [
       {
-        "number": "6,489",
+        "number": "6,510",
         "desc": "KEVs (combined catalog)"
       },
       {
-        "number": "6,408",
+        "number": "6,429",
         "desc": "In both KEVs and VulnCheck KEV"
       },
       {
-        "number": "6,408",
+        "number": "6,429",
         "desc": "VulnCheck KEV catalog"
       }
     ],
-    "vulncheckTotal": 6408,
+    "vulncheckTotal": 6429,
     "vulncheckOnly": 0,
     "labels": [
       "KEVs only",
@@ -26789,20 +26857,20 @@ window.__KEV_OVERRIDES = {
     ],
     "data": [
       81,
-      6408,
+      6429,
       0
     ]
   },
   "kevEnisaOverlap": {
     "available": true,
-    "kevTotal": 6489,
+    "kevTotal": 6510,
     "otherTotal": 39,
     "both": 39,
-    "kevOnly": 6450,
+    "kevOnly": 6471,
     "otherOnly": 0,
     "stats": [
       {
-        "number": "6,489",
+        "number": "6,510",
         "desc": "KEVs (combined catalog)"
       },
       {
@@ -26820,29 +26888,29 @@ window.__KEV_OVERRIDES = {
       "ENISA only"
     ],
     "data": [
-      6450,
+      6471,
       39,
       0
     ]
   },
   "kevEuvdOverlap": {
     "available": true,
-    "kevTotal": 6489,
-    "otherTotal": 1874,
-    "both": 1874,
-    "kevOnly": 4615,
+    "kevTotal": 6510,
+    "otherTotal": 1885,
+    "both": 1885,
+    "kevOnly": 4625,
     "otherOnly": 0,
     "stats": [
       {
-        "number": "6,489",
+        "number": "6,510",
         "desc": "KEVs (combined catalog)"
       },
       {
-        "number": "1,874",
+        "number": "1,885",
         "desc": "In both KEVs and EUVD KEV"
       },
       {
-        "number": "1,874",
+        "number": "1,885",
         "desc": "EUVD KEV catalog"
       }
     ],
@@ -26852,21 +26920,21 @@ window.__KEV_OVERRIDES = {
       "EUVD KEV only"
     ],
     "data": [
-      4615,
-      1874,
+      4625,
+      1885,
       0
     ]
   },
   "kevBeazleyOverlap": {
     "available": true,
-    "kevTotal": 6489,
+    "kevTotal": 6510,
     "otherTotal": 139,
     "both": 139,
-    "kevOnly": 6350,
+    "kevOnly": 6371,
     "otherOnly": 0,
     "stats": [
       {
-        "number": "6,489",
+        "number": "6,510",
         "desc": "KEVs (combined catalog)"
       },
       {
@@ -26884,21 +26952,21 @@ window.__KEV_OVERRIDES = {
       "Beazley only"
     ],
     "data": [
-      6350,
+      6371,
       139,
       0
     ]
   },
   "kevGoogleP0Overlap": {
     "available": true,
-    "kevTotal": 6489,
+    "kevTotal": 6510,
     "otherTotal": 413,
     "both": 413,
-    "kevOnly": 6076,
+    "kevOnly": 6097,
     "otherOnly": 0,
     "stats": [
       {
-        "number": "6,489",
+        "number": "6,510",
         "desc": "KEVs"
       },
       {
@@ -26918,21 +26986,21 @@ window.__KEV_OVERRIDES = {
       "Google P0 only"
     ],
     "data": [
-      6076,
+      6097,
       413,
       0
     ]
   },
   "kevVcdbOverlap": {
     "available": true,
-    "kevTotal": 6489,
+    "kevTotal": 6510,
     "otherTotal": 37,
     "both": 37,
-    "kevOnly": 6452,
+    "kevOnly": 6473,
     "otherOnly": 0,
     "stats": [
       {
-        "number": "6,489",
+        "number": "6,510",
         "desc": "KEVs (combined catalog)"
       },
       {
@@ -26952,21 +27020,21 @@ window.__KEV_OVERRIDES = {
       "VCDB only"
     ],
     "data": [
-      6452,
+      6473,
       37,
       0
     ]
   },
   "kevDbirOverlap": {
     "available": true,
-    "kevTotal": 6489,
+    "kevTotal": 6510,
     "otherTotal": 138,
     "both": 138,
-    "kevOnly": 6351,
+    "kevOnly": 6372,
     "otherOnly": 0,
     "stats": [
       {
-        "number": "6,489",
+        "number": "6,510",
         "desc": "KEVs (combined catalog)"
       },
       {
@@ -26984,21 +27052,21 @@ window.__KEV_OVERRIDES = {
       "DBIR only"
     ],
     "data": [
-      6351,
+      6372,
       138,
       0
     ]
   },
   "kevMandiantOverlap": {
     "available": true,
-    "kevTotal": 6489,
+    "kevTotal": 6510,
     "otherTotal": 25,
     "both": 25,
-    "kevOnly": 6464,
+    "kevOnly": 6485,
     "otherOnly": 0,
     "stats": [
       {
-        "number": "6,489",
+        "number": "6,510",
         "desc": "KEVs (combined catalog)"
       },
       {
@@ -27016,29 +27084,29 @@ window.__KEV_OVERRIDES = {
       "Mandiant only"
     ],
     "data": [
-      6464,
+      6485,
       25,
       0
     ]
   },
   "kevMetasploitOverlap": {
     "available": true,
-    "kevTotal": 6489,
-    "otherTotal": 3267,
-    "both": 1081,
-    "kevOnly": 5408,
-    "otherOnly": 2186,
+    "kevTotal": 6510,
+    "otherTotal": 3268,
+    "both": 1084,
+    "kevOnly": 5426,
+    "otherOnly": 2184,
     "stats": [
       {
-        "number": "6,489",
+        "number": "6,510",
         "desc": "KEVs (combined catalog)"
       },
       {
-        "number": "1,081",
+        "number": "1,084",
         "desc": "In both KEVs and Metasploit"
       },
       {
-        "number": "3,267",
+        "number": "3,268",
         "desc": "Metasploit catalog"
       }
     ],
@@ -27048,29 +27116,29 @@ window.__KEV_OVERRIDES = {
       "Metasploit only"
     ],
     "data": [
-      5408,
-      1081,
-      2186
+      5426,
+      1084,
+      2184
     ]
   },
   "kevNucleiOverlap": {
     "available": true,
-    "kevTotal": 6489,
-    "otherTotal": 5058,
-    "both": 2372,
-    "kevOnly": 4117,
-    "otherOnly": 2686,
+    "kevTotal": 6510,
+    "otherTotal": 5068,
+    "both": 2380,
+    "kevOnly": 4130,
+    "otherOnly": 2688,
     "stats": [
       {
-        "number": "6,489",
+        "number": "6,510",
         "desc": "KEVs (combined catalog)"
       },
       {
-        "number": "2,372",
+        "number": "2,380",
         "desc": "In both KEVs and Nuclei"
       },
       {
-        "number": "5,058",
+        "number": "5,068",
         "desc": "Nuclei catalog"
       }
     ],
@@ -27080,21 +27148,21 @@ window.__KEV_OVERRIDES = {
       "Nuclei only"
     ],
     "data": [
-      4117,
-      2372,
-      2686
+      4130,
+      2380,
+      2688
     ]
   },
   "kevExploitdbOverlap": {
     "available": true,
-    "kevTotal": 6489,
-    "otherTotal": 28164,
-    "both": 1356,
-    "kevOnly": 5133,
-    "otherOnly": 26808,
+    "kevTotal": 6510,
+    "otherTotal": 28166,
+    "both": 1357,
+    "kevOnly": 5153,
+    "otherOnly": 26809,
     "stats": [
       {
-        "number": "20.9%",
+        "number": "20.8%",
         "desc": "of KEVs are in ExploitDB"
       },
       {
@@ -27108,21 +27176,21 @@ window.__KEV_OVERRIDES = {
       "ExploitDB only"
     ],
     "data": [
-      5133,
-      1356,
-      26808
+      5153,
+      1357,
+      26809
     ]
   },
   "kevExploitRefsOverlap": {
     "available": true,
-    "kevTotal": 6489,
-    "otherTotal": 50122,
-    "both": 1171,
-    "kevOnly": 5318,
-    "otherOnly": 48951,
+    "kevTotal": 6510,
+    "otherTotal": 50232,
+    "both": 1177,
+    "kevOnly": 5333,
+    "otherOnly": 49055,
     "stats": [
       {
-        "number": "18.0%",
+        "number": "18.1%",
         "desc": "of KEVs have exploit refs in cvelistV5"
       },
       {
@@ -27136,18 +27204,18 @@ window.__KEV_OVERRIDES = {
       "Exploit refs only"
     ],
     "data": [
-      5318,
-      1171,
-      48951
+      5333,
+      1177,
+      49055
     ]
   },
   "kevGreenboneOverlap": {
     "available": true,
-    "kevTotal": 6489,
+    "kevTotal": 6510,
     "otherTotal": 75651,
-    "both": 1948,
-    "kevOnly": 4541,
-    "otherOnly": 73703,
+    "both": 1951,
+    "kevOnly": 4559,
+    "otherOnly": 73700,
     "stats": [
       {
         "number": "30.0%",
@@ -27159,16 +27227,16 @@ window.__KEV_OVERRIDES = {
       }
     ],
     "greenboneTotal": 75651,
-    "greenboneOnly": 73703,
+    "greenboneOnly": 73700,
     "labels": [
       "KEVs only",
       "Both",
       "OpenVAS only"
     ],
     "data": [
-      4541,
-      1948,
-      73703
+      4559,
+      1951,
+      73700
     ]
   },
   "kevSankey": {
@@ -27179,9 +27247,9 @@ window.__KEV_OVERRIDES = {
         "High (154,292, 34.7%)",
         "Medium (185,839, 41.8%)",
         "Low (17,946, 4.0%)",
-        "No-score (36,361, 8.2%)",
-        "KEVs (6,489, 1.5%)",
-        "No breach (437,872, 98.5%)"
+        "No-score (36,365, 8.2%)",
+        "KEVs (6,510, 1.5%)",
+        "No breach (437,855, 98.5%)"
       ],
       "color": [
         "#c62828",
@@ -27219,30 +27287,30 @@ window.__KEV_OVERRIDES = {
         5
       ],
       "value": [
-        47508,
-        151628,
-        184660,
+        47503,
+        151621,
+        184655,
         17905,
         36171,
-        2415,
-        2664,
-        1179,
+        2420,
+        2671,
+        1184,
         41,
-        190
+        194
       ]
     },
     "title": "CVE CVSS (NVD) Severity (left) → KEVs / No breach (right)"
   },
   "privtoolsMitre": {
     "available": true,
-    "fireTotal": 334,
+    "fireTotal": 336,
     "otherTotal": 618,
     "both": 6,
-    "fireOnly": 328,
+    "fireOnly": 330,
     "otherOnly": 612,
     "stats": [
       {
-        "number": "334",
+        "number": "336",
         "desc": "PrivTools EU groups"
       },
       {
@@ -27260,21 +27328,21 @@ window.__KEV_OVERRIDES = {
       "ATT&CK only"
     ],
     "data": [
-      328,
+      330,
       6,
       612
     ]
   },
   "ransomfeedMitre": {
     "available": true,
-    "fireTotal": 357,
+    "fireTotal": 360,
     "otherTotal": 618,
     "both": 8,
-    "fireOnly": 349,
+    "fireOnly": 352,
     "otherOnly": 610,
     "stats": [
       {
-        "number": "357",
+        "number": "360",
         "desc": "RansomFeed.it gangs"
       },
       {
@@ -27292,7 +27360,7 @@ window.__KEV_OVERRIDES = {
       "ATT&CK only"
     ],
     "data": [
-      349,
+      352,
       8,
       610
     ]
@@ -27300,14 +27368,14 @@ window.__KEV_OVERRIDES = {
   "kevHero": {
     "stats": [
       {
-        "value": 6489,
+        "value": 6510,
         "suffix": "",
         "isAccent": false,
         "isStatic": false,
         "desc": "KEVs: exploited in the wild"
       },
       {
-        "value": "28.2%",
+        "value": "28.4%",
         "isAccent": true,
         "isStatic": true,
         "desc": "KEVs that overlap with CISA KEV"
@@ -27327,5 +27395,5 @@ window.__KEV_OVERRIDES = {
       }
     ]
   },
-  "lastUpdated": "2026/12/16"
+  "lastUpdated": "2026/12/17"
 };

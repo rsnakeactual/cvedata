@@ -45,21 +45,21 @@
     119,
     146,
     216,
-    132,
-    168,
-    166,
-    191,
-    251
+    135,
+    169,
+    170,
+    197,
+    259
   ],
   "firstYear": 2002,
   "stats": [
     {
-      "number": "1,828",
+      "number": "1,850",
       "isAccent": true,
       "desc": "Total KEVs in CISA's catalog — the definitive list of \"known used\" vulnerabilities"
     },
     {
-      "number": "251",
+      "number": "259",
       "isAccent": false,
       "desc": "KEVs in 2026 — the peak year"
     },
