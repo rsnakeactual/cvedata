@@ -10,15 +10,15 @@
       "color": "#22C55E"
     },
     {
-      "dayRange": "Day 26 – 103",
-      "value": "103",
+      "dayRange": "Day 26 – 102",
+      "value": "102",
       "label": "Mean",
       "sublabel": "average point",
       "desc": "The average publication point, skewed upward by outliers. Most CVEs in this range are still being processed.",
       "color": "#F97316"
     },
     {
-      "dayRange": "Day 104 – 245",
+      "dayRange": "Day 103 – 245",
       "value": "245",
       "label": "90th percentile",
       "sublabel": "10% of CVEs still haven't been published by this point",
@@ -43,7 +43,7 @@
     "365+ days"
   ],
   "delayData": [
-    35.7,
+    35.8,
     18.1,
     19.3,
     12.2,

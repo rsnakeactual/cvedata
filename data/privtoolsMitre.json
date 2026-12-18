@@ -1,13 +1,13 @@
 {
   "available": true,
-  "fireTotal": 336,
+  "fireTotal": 338,
   "otherTotal": 618,
   "both": 6,
-  "fireOnly": 330,
+  "fireOnly": 332,
   "otherOnly": 612,
   "stats": [
     {
-      "number": "336",
+      "number": "338",
       "desc": "PrivTools EU groups"
     },
     {
@@ -25,7 +25,7 @@
     "ATT&CK only"
   ],
   "data": [
-    330,
+    332,
     6,
     612
   ]

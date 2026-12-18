@@ -1,13 +1,13 @@
 {
   "available": true,
-  "kevTotal": 6510,
+  "kevTotal": 6537,
   "otherTotal": 25,
   "both": 25,
-  "kevOnly": 6485,
+  "kevOnly": 6512,
   "otherOnly": 0,
   "stats": [
     {
-      "number": "6,510",
+      "number": "6,537",
       "desc": "KEVs (combined catalog)"
     },
     {
@@ -25,7 +25,7 @@
     "Mandiant only"
   ],
   "data": [
-    6485,
+    6512,
     25,
     0
   ]
