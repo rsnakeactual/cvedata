@@ -1,25 +1,25 @@
 {
   "available": true,
-  "kevTotal": 6537,
-  "otherTotal": 1853,
-  "both": 1853,
-  "kevOnly": 4684,
+  "kevTotal": 6566,
+  "otherTotal": 1861,
+  "both": 1861,
+  "kevOnly": 4705,
   "otherOnly": 0,
   "stats": [
     {
-      "number": "6,537",
+      "number": "6,566",
       "desc": "KEVs (combined catalog)"
     },
     {
-      "number": "1,853",
+      "number": "1,861",
       "desc": "In both KEVs and CISA KEV"
     },
     {
-      "number": "1,853",
+      "number": "1,861",
       "desc": "CISA KEV catalog"
     }
   ],
-  "cisaTotal": 1853,
+  "cisaTotal": 1861,
   "cisaOnly": 0,
   "labels": [
     "KEVs only",
@@ -27,8 +27,8 @@
     "CISA KEV only"
   ],
   "data": [
-    4684,
-    1853,
+    4705,
+    1861,
     0
   ]
 }
