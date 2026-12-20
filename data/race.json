@@ -2,15 +2,15 @@
   "available": true,
   "speedMetrics": [
     {
-      "dayRange": "Day 0 – 25",
-      "value": "25",
+      "dayRange": "Day 0 – 24",
+      "value": "24",
       "label": "Median",
       "sublabel": "50% published",
-      "desc": "Half of all CVEs are published within 25 days of discovery. This is the fastest half of the pipeline.",
+      "desc": "Half of all CVEs are published within 24 days of discovery. This is the fastest half of the pipeline.",
       "color": "#22C55E"
     },
     {
-      "dayRange": "Day 26 – 102",
+      "dayRange": "Day 25 – 102",
       "value": "102",
       "label": "Mean",
       "sublabel": "average point",

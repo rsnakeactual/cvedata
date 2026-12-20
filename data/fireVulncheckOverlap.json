@@ -1,10 +1,10 @@
 {
   "available": true,
   "fireTotal": 650,
-  "otherTotal": 6486,
+  "otherTotal": 6489,
   "both": 546,
   "fireOnly": 104,
-  "otherOnly": 5940,
+  "otherOnly": 5943,
   "stats": [
     {
       "number": "650",
@@ -15,7 +15,7 @@
       "desc": "In both FIRE and VulnCheck KEV"
     },
     {
-      "number": "6,486",
+      "number": "6,489",
       "desc": "VulnCheck KEV catalog"
     }
   ],
@@ -27,6 +27,6 @@
   "data": [
     104,
     546,
-    5940
+    5943
   ]
 }

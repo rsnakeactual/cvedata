@@ -1,19 +1,19 @@
 {
   "available": true,
-  "cvelistTotal": 450273,
+  "cvelistTotal": 450617,
   "bars": [
     {
       "name": "EUVD (EU)",
       "overlapPct": 100,
-      "overlapCount": 448623,
-      "dbTotal": 506549,
+      "overlapCount": 449006,
+      "dbTotal": 506932,
       "scoreDisagreePct": 20
     },
     {
       "name": "JVN iPedia (Japan)",
       "overlapPct": 71,
-      "overlapCount": 320679,
-      "dbTotal": 320755,
+      "overlapCount": 321789,
+      "dbTotal": 321865,
       "scoreDisagreePct": 18
     },
     {
@@ -33,16 +33,16 @@
   ],
   "stats": [
     {
-      "number": "450,273",
+      "number": "450,617",
       "desc": "CVEs in cvelistV5 (baseline)"
     },
     {
-      "number": "448,623 overlap (100% of cvelistV5)",
-      "desc": "EUVD (EU): 506,549 total"
+      "number": "449,006 overlap (100% of cvelistV5)",
+      "desc": "EUVD (EU): 506,932 total"
     },
     {
-      "number": "320,679 overlap (71% of cvelistV5)",
-      "desc": "JVN iPedia (Japan): 320,755 total"
+      "number": "321,789 overlap (71% of cvelistV5)",
+      "desc": "JVN iPedia (Japan): 321,865 total"
     },
     {
       "number": "94,428 overlap (21% of cvelistV5)",
