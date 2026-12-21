@@ -2,14 +2,14 @@
   "available": true,
   "items": [
     {
-      "num": "450,617",
+      "num": "450,972",
       "title": "The CVE flood",
-      "body": "10 CVEs were published in 2027. Total has passed 450,617 and keeps growing."
+      "body": "10 CVEs were published in 2027. Total has passed 450,972 and keeps growing."
     },
     {
-      "num": "4.78%",
+      "num": "4.79%",
       "title": "Critical ≠ exploited",
-      "body": "Only 4.78% of Critical CVEs are actually exploited. CVSS severity is not an indicator of what attackers use."
+      "body": "Only 4.79% of Critical CVEs are actually exploited. CVSS severity is not an indicator of what attackers use."
     },
     {
       "num": "20%",

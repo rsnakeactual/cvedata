@@ -1,25 +1,25 @@
 {
   "available": true,
-  "kevTotal": 6569,
-  "otherTotal": 6489,
-  "both": 6489,
+  "kevTotal": 6574,
+  "otherTotal": 6494,
+  "both": 6494,
   "kevOnly": 80,
   "otherOnly": 0,
   "stats": [
     {
-      "number": "6,569",
+      "number": "6,574",
       "desc": "KEVs (combined catalog)"
     },
     {
-      "number": "6,489",
+      "number": "6,494",
       "desc": "In both KEVs and VulnCheck KEV"
     },
     {
-      "number": "6,489",
+      "number": "6,494",
       "desc": "VulnCheck KEV catalog"
     }
   ],
-  "vulncheckTotal": 6489,
+  "vulncheckTotal": 6494,
   "vulncheckOnly": 0,
   "labels": [
     "KEVs only",
@@ -28,7 +28,7 @@
   ],
   "data": [
     80,
-    6489,
+    6494,
     0
   ]
 }

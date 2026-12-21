@@ -1,13 +1,13 @@
 {
   "available": true,
-  "kevTotal": 6569,
+  "kevTotal": 6574,
   "otherTotal": 1861,
   "both": 1861,
-  "kevOnly": 4708,
+  "kevOnly": 4713,
   "otherOnly": 0,
   "stats": [
     {
-      "number": "6,569",
+      "number": "6,574",
       "desc": "KEVs (combined catalog)"
     },
     {
@@ -27,7 +27,7 @@
     "CISA KEV only"
   ],
   "data": [
-    4708,
+    4713,
     1861,
     0
   ]
