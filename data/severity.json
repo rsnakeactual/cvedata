@@ -26,25 +26,25 @@
     {
       "level": "critical",
       "name": "Critical",
-      "count": "50,441",
+      "count": "50,475",
       "pct": "12% of scored CVEs"
     },
     {
       "level": "high",
       "name": "High",
-      "count": "156,218",
+      "count": "156,322",
       "pct": "38% of scored CVEs"
     },
     {
       "level": "medium",
       "name": "Medium",
-      "count": "188,088",
+      "count": "188,258",
       "pct": "46% of scored CVEs"
     },
     {
       "level": "low",
       "name": "Low",
-      "count": "18,271",
+      "count": "18,298",
       "pct": "4% of scored CVEs"
     }
   ],
@@ -106,7 +106,7 @@
     3543,
     3815,
     3701,
-    10617
+    10651
   ],
   "high": [
     579,
@@ -136,7 +136,7 @@
     10586,
     13359,
     15942,
-    42462
+    42566
   ],
   "medium": [
     564,
@@ -166,7 +166,7 @@
     14902,
     19273,
     19774,
-    42199
+    42369
   ],
   "low": [
     162,
@@ -195,7 +195,7 @@
     865,
     1276,
     1612,
-    2058,
-    4574
+    2059,
+    4600
   ]
 }

@@ -2,14 +2,14 @@
   "available": true,
   "items": [
     {
-      "num": "450,972",
+      "num": "451,601",
       "title": "The CVE flood",
-      "body": "10 CVEs were published in 2027. Total has passed 450,972 and keeps growing."
+      "body": "10 CVEs were published in 2027. Total has passed 451,601 and keeps growing."
     },
     {
-      "num": "4.79%",
+      "num": "4.80%",
       "title": "Critical ≠ exploited",
-      "body": "Only 4.79% of Critical CVEs are actually exploited. CVSS severity is not an indicator of what attackers use."
+      "body": "Only 4.80% of Critical CVEs are actually exploited. CVSS severity is not an indicator of what attackers use."
     },
     {
       "num": "20%",
@@ -19,10 +19,10 @@
     {
       "num": "9.8",
       "title": "Overrepresented scores",
-      "body": "CVSS 9.8 appears far more often than the calculator would predict (27946:1 ratio). Researchers and hackers have strong preferences."
+      "body": "CVSS 9.8 appears far more often than the calculator would predict (27953:1 ratio). Researchers and hackers have strong preferences."
     },
     {
-      "num": "19,554",
+      "num": "19,559",
       "title": "Rejected CVEs",
       "body": "Duplicates, errors, and non-vulnerabilities that slipped through. Quality control is straining."
     },
