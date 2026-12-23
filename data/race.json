@@ -18,15 +18,15 @@
       "color": "#F97316"
     },
     {
-      "dayRange": "Day 103 – 245",
-      "value": "245",
+      "dayRange": "Day 103 – 244",
+      "value": "244",
       "label": "90th percentile",
       "sublabel": "10% of CVEs still haven't been published by this point",
       "desc": "These are the stragglers in the system.",
       "color": "#E63946"
     },
     {
-      "dayRange": "Day 246+",
+      "dayRange": "Day 245+",
       "value": "6,263+",
       "label": "Long tail",
       "sublabel": "",
@@ -43,7 +43,7 @@
     "365+ days"
   ],
   "delayData": [
-    35.9,
+    36,
     18.1,
     19.2,
     12.2,

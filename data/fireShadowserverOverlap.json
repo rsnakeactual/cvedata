@@ -1,21 +1,21 @@
 {
   "available": true,
   "fireTotal": 650,
-  "otherTotal": 1525,
-  "both": 190,
-  "fireOnly": 460,
-  "otherOnly": 1335,
+  "otherTotal": 1535,
+  "both": 191,
+  "fireOnly": 459,
+  "otherOnly": 1344,
   "stats": [
     {
       "number": "650",
       "desc": "FIRE vulnerabilities"
     },
     {
-      "number": "190",
+      "number": "191",
       "desc": "In both FIRE and Shadowserver"
     },
     {
-      "number": "1,525",
+      "number": "1,535",
       "desc": "Shadowserver catalog"
     }
   ],
@@ -25,8 +25,8 @@
     "Shadowserver only"
   ],
   "data": [
-    460,
-    190,
-    1335
+    459,
+    191,
+    1344
   ]
 }

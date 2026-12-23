@@ -1,12 +1,12 @@
 {
   "available": true,
-  "cvelistTotal": 451601,
+  "cvelistTotal": 452916,
   "bars": [
     {
       "name": "EUVD (EU)",
       "overlapPct": 100,
-      "overlapCount": 449953,
-      "dbTotal": 507879,
+      "overlapCount": 451211,
+      "dbTotal": 509136,
       "scoreDisagreePct": 20
     },
     {
@@ -33,12 +33,12 @@
   ],
   "stats": [
     {
-      "number": "451,601",
+      "number": "452,916",
       "desc": "CVEs in cvelistV5 (baseline)"
     },
     {
-      "number": "449,953 overlap (100% of cvelistV5)",
-      "desc": "EUVD (EU): 507,879 total"
+      "number": "451,211 overlap (100% of cvelistV5)",
+      "desc": "EUVD (EU): 509,136 total"
     },
     {
       "number": "321,789 overlap (71% of cvelistV5)",
