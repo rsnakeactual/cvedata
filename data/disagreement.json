@@ -12,7 +12,7 @@
     "4.0+"
   ],
   "data": [
-    84.9,
+    84.8,
     4.5,
     5.7,
     2.3,
@@ -43,7 +43,7 @@
       "desc": "Disagreement where scores differ by 0.05 or more"
     },
     {
-      "number": "244,912",
+      "number": "245,843",
       "desc": "CVEs jointly scored by NVD and CNA/ADP"
     },
     {

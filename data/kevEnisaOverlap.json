@@ -1,13 +1,13 @@
 {
   "available": true,
-  "kevTotal": 6626,
+  "kevTotal": 6641,
   "otherTotal": 39,
   "both": 39,
-  "kevOnly": 6587,
+  "kevOnly": 6602,
   "otherOnly": 0,
   "stats": [
     {
-      "number": "6,626",
+      "number": "6,641",
       "desc": "KEVs (combined catalog)"
     },
     {
@@ -25,7 +25,7 @@
     "ENISA only"
   ],
   "data": [
-    6587,
+    6602,
     39,
     0
   ]
