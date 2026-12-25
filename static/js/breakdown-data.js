@@ -7,8 +7,8 @@ window.__BREAKDOWN_DATA = {
   "scannableFireComplete": 182,
   "notScannableFire": 231,
   "cveUniverseSplit": {
-    "noKnownBreach": "446,217 (98.5%)",
-    "breachesOnly": "6,090 (1.3%)",
+    "noKnownBreach": "446,823 (98.5%)",
+    "breachesOnly": "6,098 (1.3%)",
     "breachesLosses": "650 (0.1%)"
   },
   "modals": {
@@ -106,5 +106,5 @@ window.__BREAKDOWN_DATA = {
     }
   },
   "note": "cveUniverseSplit is read from fireSankey.json when that graph output exists; otherwise editorial placeholders. fireTotal/scannableFire/notScannableFire and presence/complete splits are computed from FIRE_vulns.csv (or raw sources) and vulnerabilities/templates/scannable YAML tags.",
-  "lastUpdated": "2026/12/24"
+  "lastUpdated": "2026/12/25"
 };

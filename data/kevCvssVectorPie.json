@@ -6,8 +6,8 @@
       "Other vectors"
     ],
     "data": [
-      1567,
-      4318
+      1570,
+      4324
     ],
     "topVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
   },
@@ -17,8 +17,8 @@
       "Other vectors"
     ],
     "data": [
-      22392,
-      320267
+      22407,
+      320766
     ],
     "topVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
   }

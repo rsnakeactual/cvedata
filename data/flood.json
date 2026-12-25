@@ -53,20 +53,20 @@
     110268,
     128091,
     145783,
-    166929,
-    190435,
-    218080,
-    249603,
-    288996,
-    334777,
-    453546,
-    453556
+    166930,
+    190437,
+    218082,
+    249605,
+    288998,
+    334779,
+    453852,
+    453862
   ],
   "peakYear": "2026",
-  "peakCount": 118769,
+  "peakCount": 119073,
   "insights": [
     {
-      "number": "118,769",
+      "number": "119,073",
       "desc": "CVEs published in 2026 so far — already the highest single-year total ever recorded, and the year is not over"
     },
     {
@@ -74,7 +74,7 @@
       "desc": "Increase of new CVEs reported from 2024 to 2025. The number of new CVEs published each year is accelerating."
     },
     {
-      "number": "453,556",
+      "number": "453,862",
       "desc": "Total CVEs since 1999. The first 100,000 took 18 years. The last 100,000 took just 2."
     }
   ]

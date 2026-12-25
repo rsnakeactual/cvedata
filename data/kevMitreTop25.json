@@ -1,8 +1,8 @@
 {
   "available": true,
   "labels": [
-    "CWE-89 (MITRE #23)",
     "CWE-78 (MITRE #19)",
+    "CWE-89 (MITRE #23)",
     "CWE-79 (MITRE #25)",
     "CWE-22 (MITRE #21)",
     "CWE-94 (MITRE #15)",
@@ -29,17 +29,17 @@
   ],
   "data": [
     357,
-    355,
-    339,
+    357,
+    340,
     323,
-    239,
+    240,
     232,
     224,
     184,
     156,
-    142,
+    143,
     139,
-    135,
+    136,
     130,
     128,
     118,
@@ -55,8 +55,8 @@
     3
   ],
   "fullNames": [
-    "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
     "CWE-78: Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')",
+    "CWE-89: Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection')",
     "CWE-79: Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting')",
     "CWE-22: Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal')",
     "CWE-94: Improper Control of Generation of Code ('Code Injection')",
