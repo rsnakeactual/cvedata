@@ -1,13 +1,13 @@
 {
   "available": true,
-  "kevTotal": 6650,
+  "kevTotal": 6659,
   "otherTotal": 1902,
   "both": 1902,
-  "kevOnly": 4748,
+  "kevOnly": 4757,
   "otherOnly": 0,
   "stats": [
     {
-      "number": "6,650",
+      "number": "6,659",
       "desc": "KEVs (combined catalog)"
     },
     {
@@ -25,7 +25,7 @@
     "EUVD KEV only"
   ],
   "data": [
-    4748,
+    4757,
     1902,
     0
   ]

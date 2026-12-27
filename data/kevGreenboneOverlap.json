@@ -1,10 +1,10 @@
 {
   "available": true,
-  "kevTotal": 6650,
+  "kevTotal": 6659,
   "otherTotal": 75651,
-  "both": 1958,
-  "kevOnly": 4692,
-  "otherOnly": 73693,
+  "both": 1960,
+  "kevOnly": 4699,
+  "otherOnly": 73691,
   "stats": [
     {
       "number": "29.4%",
@@ -16,15 +16,15 @@
     }
   ],
   "greenboneTotal": 75651,
-  "greenboneOnly": 73693,
+  "greenboneOnly": 73691,
   "labels": [
     "KEVs only",
     "Both",
     "OpenVAS only"
   ],
   "data": [
-    4692,
-    1958,
-    73693
+    4699,
+    1960,
+    73691
   ]
 }

@@ -233,106 +233,106 @@ window.__FIRE_OVERRIDES = {
       "1.00"
     ],
     "data": [
-      45,
-      24,
+      44,
+      25,
       19,
       16,
-      15,
-      5,
-      6,
-      8,
-      5,
-      2,
-      6,
-      0,
-      6,
-      1,
-      4,
-      0,
-      3,
-      1,
-      7,
-      1,
-      2,
-      0,
-      5,
-      2,
-      3,
-      1,
-      3,
-      1,
-      6,
-      7,
-      8,
-      1,
-      3,
-      1,
-      0,
-      1,
-      2,
-      4,
-      1,
-      3,
-      1,
-      3,
-      2,
-      2,
-      3,
-      2,
-      3,
-      1,
-      3,
-      2,
-      1,
-      1,
-      2,
-      3,
-      1,
-      2,
-      2,
-      1,
-      2,
-      1,
-      3,
-      2,
-      1,
-      1,
-      3,
-      2,
-      2,
-      4,
-      2,
-      2,
-      5,
-      3,
-      4,
-      1,
-      4,
-      2,
-      2,
-      3,
-      7,
-      0,
-      3,
-      4,
-      5,
-      4,
-      9,
-      8,
-      9,
-      8,
-      7,
-      8,
-      7,
-      6,
-      5,
       14,
-      10,
+      5,
+      6,
+      9,
+      6,
+      1,
+      5,
+      1,
+      6,
+      1,
+      4,
+      0,
+      3,
+      1,
+      7,
+      1,
+      2,
+      0,
+      4,
+      2,
+      1,
+      1,
+      5,
+      0,
+      7,
+      7,
+      8,
+      1,
+      3,
+      1,
+      0,
+      1,
+      2,
+      4,
+      1,
+      3,
+      1,
+      3,
+      2,
+      2,
+      2,
+      3,
+      3,
+      1,
+      2,
+      2,
+      1,
+      1,
+      2,
+      3,
+      2,
+      3,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      0,
+      1,
+      2,
+      2,
+      2,
+      4,
+      2,
+      2,
+      7,
+      2,
+      4,
+      2,
+      4,
+      1,
+      3,
+      3,
+      7,
+      0,
+      2,
+      3,
+      7,
+      4,
+      9,
+      8,
+      9,
+      8,
+      6,
+      8,
+      8,
+      3,
+      7,
+      14,
+      9,
+      14,
       16,
-      14,
-      18,
-      22,
-      146,
+      17,
+      24,
+      147,
       0
     ],
     "matched": 642,
@@ -373,10 +373,10 @@ window.__FIRE_OVERRIDES = {
   "fireVulncheckOverlap": {
     "available": true,
     "fireTotal": 650,
-    "otherTotal": 6570,
+    "otherTotal": 6579,
     "both": 546,
     "fireOnly": 104,
-    "otherOnly": 6024,
+    "otherOnly": 6033,
     "stats": [
       {
         "number": "650",
@@ -387,7 +387,7 @@ window.__FIRE_OVERRIDES = {
         "desc": "In both FIRE and VulnCheck KEV"
       },
       {
-        "number": "6,570",
+        "number": "6,579",
         "desc": "VulnCheck KEV catalog"
       }
     ],
@@ -399,7 +399,7 @@ window.__FIRE_OVERRIDES = {
     "data": [
       104,
       546,
-      6024
+      6033
     ]
   },
   "fireVcdbOverlap": {
@@ -469,10 +469,10 @@ window.__FIRE_OVERRIDES = {
   "fireNucleiOverlap": {
     "available": true,
     "fireTotal": 650,
-    "otherTotal": 5119,
+    "otherTotal": 5120,
     "both": 271,
     "fireOnly": 379,
-    "otherOnly": 4848,
+    "otherOnly": 4849,
     "stats": [
       {
         "number": "650",
@@ -483,7 +483,7 @@ window.__FIRE_OVERRIDES = {
         "desc": "In both FIRE and Nuclei"
       },
       {
-        "number": "5,119",
+        "number": "5,120",
         "desc": "Nuclei catalog"
       }
     ],
@@ -495,7 +495,7 @@ window.__FIRE_OVERRIDES = {
     "data": [
       379,
       271,
-      4848
+      4849
     ]
   },
   "fireMetasploitOverlap": {
@@ -561,10 +561,10 @@ window.__FIRE_OVERRIDES = {
   "fireExploitRefsOverlap": {
     "available": true,
     "fireTotal": 650,
-    "otherTotal": 51160,
+    "otherTotal": 51176,
     "both": 89,
     "fireOnly": 561,
-    "otherOnly": 51071,
+    "otherOnly": 51087,
     "stats": [
       {
         "number": "13.7%",
@@ -583,7 +583,7 @@ window.__FIRE_OVERRIDES = {
     "data": [
       561,
       89,
-      51071
+      51087
     ]
   },
   "fireGreenboneOverlap": {
@@ -891,7 +891,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 99
+        "y": 100
       },
       {
         "x": 9.8,
@@ -935,7 +935,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 7.8,
-        "y": 90
+        "y": 89
       },
       {
         "x": 4.9,
@@ -971,7 +971,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 5.3,
-        "y": 3.6
+        "y": 3.7
       },
       {
         "x": 9.8,
@@ -1103,7 +1103,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 8.1,
-        "y": 44
+        "y": 70
       },
       {
         "x": 9.8,
@@ -1227,7 +1227,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 6.9,
-        "y": 85
+        "y": 86
       },
       {
         "x": 9.9,
@@ -1347,7 +1347,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 10,
-        "y": 89
+        "y": 90
       },
       {
         "x": 8.8,
@@ -1783,7 +1783,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 5,
-        "y": 24
+        "y": 27
       },
       {
         "x": 6.5,
@@ -1791,7 +1791,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 7.5,
-        "y": 82
+        "y": 83
       },
       {
         "x": 9.8,
@@ -1811,7 +1811,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 97
+        "y": 98
       },
       {
         "x": 4.4,
@@ -2023,7 +2023,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 81
+        "y": 82
       },
       {
         "x": 5.5,
@@ -2203,7 +2203,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 22
+        "y": 45
       },
       {
         "x": 9.1,
@@ -2271,7 +2271,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 2.7,
-        "y": 65
+        "y": 54
       },
       {
         "x": 9.8,
@@ -2343,7 +2343,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 0.63
+        "y": 0.65
       },
       {
         "x": 9.8,
@@ -2407,7 +2407,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 8.1,
-        "y": 4
+        "y": 4.1
       },
       {
         "x": 9.8,
@@ -2427,7 +2427,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 9,
-        "y": 95
+        "y": 98
       },
       {
         "x": 9.8,
@@ -2439,7 +2439,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 2.7,
-        "y": 0.36
+        "y": 0.42
       },
       {
         "x": 10,
@@ -2563,7 +2563,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 7.2,
-        "y": 63
+        "y": 71
       },
       {
         "x": 9.8,
@@ -2575,11 +2575,11 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 27
+        "y": 28
       },
       {
         "x": 9.8,
-        "y": 90
+        "y": 91
       },
       {
         "x": 9.8,
@@ -2595,7 +2595,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 9.6
+        "y": 8.9
       },
       {
         "x": 5.9,
@@ -2603,7 +2603,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 24
+        "y": 27
       },
       {
         "x": 7.8,
@@ -2611,7 +2611,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 8.8,
-        "y": 4.1
+        "y": 7.1
       },
       {
         "x": 9.8,
@@ -2635,7 +2635,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 7.5,
-        "y": 0.99
+        "y": 1
       },
       {
         "x": 10,
@@ -2679,7 +2679,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 8.1,
-        "y": 48
+        "y": 54
       },
       {
         "x": 9.8,
@@ -2687,7 +2687,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 10,
-        "y": 92
+        "y": 93
       },
       {
         "x": 10,
@@ -2695,7 +2695,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 10,
-        "y": 91
+        "y": 92
       },
       {
         "x": 9.8,
@@ -2707,7 +2707,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 10,
-        "y": 72
+        "y": 73
       },
       {
         "x": 6.1,
@@ -2747,7 +2747,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 94
+        "y": 95
       },
       {
         "x": 9.8,
@@ -2755,7 +2755,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 53
+        "y": 56
       },
       {
         "x": 9.8,
@@ -2763,11 +2763,11 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 5.2
+        "y": 5.5
       },
       {
         "x": 9.3,
-        "y": 76
+        "y": 77
       },
       {
         "x": 9.3,
@@ -2775,15 +2775,15 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 5.5,
-        "y": 0.23
+        "y": 0.26
       },
       {
         "x": 5.9,
-        "y": 89
+        "y": 90
       },
       {
         "x": 9.8,
-        "y": 96
+        "y": 97
       },
       {
         "x": 9.8,
@@ -3107,7 +3107,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 10,
-        "y": 98
+        "y": 100
       },
       {
         "x": 8.8,
@@ -3179,7 +3179,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 8.8,
-        "y": 92
+        "y": 98
       },
       {
         "x": 7.2,
@@ -3239,7 +3239,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 61
+        "y": 59
       },
       {
         "x": 9.8,
@@ -3309,13 +3309,13 @@ window.__FIRE_OVERRIDES = {
     "available": true,
     "node": {
       "label": [
-        "Critical (50,699, 11.17%)",
-        "High (157,191, 34.63%)",
-        "Medium (189,521, 41.75%)",
-        "Low (18,359, 4.04%)",
-        "No-score (38,130, 8.40%)",
-        "No breach/loss (447,151, 98.51%)",
-        "ICE (6,099, 1.34%)",
+        "Critical (50,708, 11.17%)",
+        "High (157,269, 34.63%)",
+        "Medium (189,629, 41.76%)",
+        "Low (18,365, 4.04%)",
+        "No-score (38,141, 8.40%)",
+        "No breach/loss (447,354, 98.51%)",
+        "ICE (6,108, 1.35%)",
         "FIRE (650, 0.14%)"
       ],
       "color": [
@@ -3365,19 +3365,19 @@ window.__FIRE_OVERRIDES = {
         7
       ],
       "value": [
-        48194,
-        154409,
-        188305,
-        18316,
-        37927,
-        2174,
-        2553,
-        1140,
+        48200,
+        154485,
+        188411,
+        18322,
+        37936,
+        2177,
+        2555,
+        1142,
         40,
         76,
         229,
         331,
-        192,
+        194,
         3,
         11
       ]
@@ -3447,10 +3447,10 @@ window.__FIRE_OVERRIDES = {
   "fireIceOverlap": {
     "available": true,
     "fireTotal": 650,
-    "otherTotal": 6650,
+    "otherTotal": 6659,
     "both": 551,
     "fireOnly": 99,
-    "otherOnly": 6099,
+    "otherOnly": 6108,
     "stats": [
       {
         "number": "650",
@@ -3461,7 +3461,7 @@ window.__FIRE_OVERRIDES = {
         "desc": "In both FIRE and ICE (combined)"
       },
       {
-        "number": "6,650",
+        "number": "6,659",
         "desc": "ICE (combined) catalog"
       }
     ],
@@ -3473,7 +3473,7 @@ window.__FIRE_OVERRIDES = {
     "data": [
       99,
       551,
-      6099
+      6108
     ]
   },
   "fireMandiantOverlap": {
@@ -5155,14 +5155,14 @@ window.__FIRE_OVERRIDES = {
   },
   "privtoolsMitre": {
     "available": true,
-    "fireTotal": 342,
+    "fireTotal": 343,
     "otherTotal": 625,
     "both": 6,
-    "fireOnly": 336,
+    "fireOnly": 337,
     "otherOnly": 619,
     "stats": [
       {
-        "number": "342",
+        "number": "343",
         "desc": "PrivTools EU groups"
       },
       {
@@ -5180,21 +5180,21 @@ window.__FIRE_OVERRIDES = {
       "ATT&CK only"
     ],
     "data": [
-      336,
+      337,
       6,
       619
     ]
   },
   "ransomfeedMitre": {
     "available": true,
-    "fireTotal": 370,
+    "fireTotal": 376,
     "otherTotal": 625,
     "both": 8,
-    "fireOnly": 362,
+    "fireOnly": 368,
     "otherOnly": 617,
     "stats": [
       {
-        "number": "370",
+        "number": "376",
         "desc": "RansomFeed.it gangs"
       },
       {
@@ -5212,7 +5212,7 @@ window.__FIRE_OVERRIDES = {
       "ATT&CK only"
     ],
     "data": [
-      362,
+      368,
       8,
       617
     ]
@@ -9602,8 +9602,8 @@ window.__FIRE_OVERRIDES = {
         "Other vectors"
       ],
       "data": [
-        22409,
-        321036
+        22412,
+        321234
       ],
       "topVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
     }
@@ -9624,7 +9624,7 @@ window.__FIRE_OVERRIDES = {
         "desc": "Overlap with CISA KEV"
       },
       {
-        "value": 6099,
+        "value": 6108,
         "suffix": "",
         "isAccent": false,
         "isStatic": false,
@@ -9638,5 +9638,5 @@ window.__FIRE_OVERRIDES = {
       }
     ]
   },
-  "lastUpdated": "2026/12/26"
+  "lastUpdated": "2026/12/27"
 };
