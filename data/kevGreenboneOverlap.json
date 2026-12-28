@@ -1,9 +1,9 @@
 {
   "available": true,
-  "kevTotal": 6659,
+  "kevTotal": 6660,
   "otherTotal": 75651,
   "both": 1960,
-  "kevOnly": 4699,
+  "kevOnly": 4700,
   "otherOnly": 73691,
   "stats": [
     {
@@ -23,7 +23,7 @@
     "OpenVAS only"
   ],
   "data": [
-    4699,
+    4700,
     1960,
     73691
   ]

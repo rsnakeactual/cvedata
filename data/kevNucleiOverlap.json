@@ -1,13 +1,13 @@
 {
   "available": true,
-  "kevTotal": 6659,
+  "kevTotal": 6660,
   "otherTotal": 5120,
   "both": 2415,
-  "kevOnly": 4244,
+  "kevOnly": 4245,
   "otherOnly": 2705,
   "stats": [
     {
-      "number": "6,659",
+      "number": "6,660",
       "desc": "KEVs (combined catalog)"
     },
     {
@@ -25,7 +25,7 @@
     "Nuclei only"
   ],
   "data": [
-    4244,
+    4245,
     2415,
     2705
   ]
