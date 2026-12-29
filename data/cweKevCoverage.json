@@ -5,16 +5,16 @@
     "CWEs without KEVs"
   ],
   "data": [
-    277,
-    692
+    278,
+    691
   ],
   "stats": [
     {
-      "number": "277",
+      "number": "278",
       "desc": "CWEs with ≥1 KEV"
     },
     {
-      "number": "28.6%",
+      "number": "28.7%",
       "desc": "Of all CWEs in CWE catalog"
     }
   ]

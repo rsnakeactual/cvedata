@@ -15,28 +15,28 @@
   "data": [
     436,
     129,
-    111,
+    112,
     104,
     97,
     53,
     51,
     46,
     39,
-    6023
+    6058
   ],
-  "kevTotal": 6660,
-  "naCount": 2644,
+  "kevTotal": 6693,
+  "naCount": 2646,
   "stats": [
     {
       "number": "436",
       "desc": "Largest vendor bucket: Microsoft"
     },
     {
-      "number": "6,023",
+      "number": "6,058",
       "desc": "Other: vendors beyond top 9, plus CVEs without CNA vendor"
     },
     {
-      "number": "2,644",
+      "number": "2,646",
       "desc": "KEVs missing from CVElist or without CNA vendor field"
     }
   ]

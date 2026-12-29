@@ -1,10 +1,10 @@
 {
   "available": true,
   "fireTotal": 650,
-  "kevTotal": 1867,
+  "kevTotal": 1870,
   "both": 448,
   "fireOnly": 202,
-  "kevOnly": 1419,
+  "kevOnly": 1422,
   "stats": [
     {
       "number": "650",
@@ -15,7 +15,7 @@
       "desc": "In both FIRE and CISA KEV"
     },
     {
-      "number": "1,867",
+      "number": "1,870",
       "desc": "CISA KEV catalog"
     }
   ]
