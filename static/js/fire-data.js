@@ -108,10 +108,10 @@ window.__FIRE_OVERRIDES = {
   "fireKevOverlap": {
     "available": true,
     "fireTotal": 650,
-    "kevTotal": 1874,
+    "kevTotal": 1882,
     "both": 448,
     "fireOnly": 202,
-    "kevOnly": 1426,
+    "kevOnly": 1434,
     "stats": [
       {
         "number": "650",
@@ -122,7 +122,7 @@ window.__FIRE_OVERRIDES = {
         "desc": "In both FIRE and CISA KEV"
       },
       {
-        "number": "1,874",
+        "number": "1,882",
         "desc": "CISA KEV catalog"
       }
     ]
@@ -251,8 +251,8 @@ window.__FIRE_OVERRIDES = {
       0,
       3,
       1,
-      7,
-      1,
+      6,
+      2,
       2,
       0,
       4,
@@ -279,9 +279,9 @@ window.__FIRE_OVERRIDES = {
       2,
       2,
       3,
-      3,
-      1,
       2,
+      1,
+      3,
       2,
       1,
       1,
@@ -306,8 +306,8 @@ window.__FIRE_OVERRIDES = {
       7,
       2,
       3,
-      2,
-      4,
+      3,
+      3,
       1,
       3,
       3,
@@ -373,10 +373,10 @@ window.__FIRE_OVERRIDES = {
   "fireVulncheckOverlap": {
     "available": true,
     "fireTotal": 650,
-    "otherTotal": 6630,
+    "otherTotal": 6650,
     "both": 546,
     "fireOnly": 104,
-    "otherOnly": 6084,
+    "otherOnly": 6104,
     "stats": [
       {
         "number": "650",
@@ -387,7 +387,7 @@ window.__FIRE_OVERRIDES = {
         "desc": "In both FIRE and VulnCheck KEV"
       },
       {
-        "number": "6,630",
+        "number": "6,650",
         "desc": "VulnCheck KEV catalog"
       }
     ],
@@ -399,7 +399,7 @@ window.__FIRE_OVERRIDES = {
     "data": [
       104,
       546,
-      6084
+      6104
     ]
   },
   "fireVcdbOverlap": {
@@ -561,10 +561,10 @@ window.__FIRE_OVERRIDES = {
   "fireExploitRefsOverlap": {
     "available": true,
     "fireTotal": 650,
-    "otherTotal": 51666,
+    "otherTotal": 51799,
     "both": 89,
     "fireOnly": 561,
-    "otherOnly": 51577,
+    "otherOnly": 51710,
     "stats": [
       {
         "number": "13.7%",
@@ -583,7 +583,7 @@ window.__FIRE_OVERRIDES = {
     "data": [
       561,
       89,
-      51577
+      51710
     ]
   },
   "fireGreenboneOverlap": {
@@ -617,10 +617,10 @@ window.__FIRE_OVERRIDES = {
   "fireShadowserverOverlap": {
     "available": true,
     "fireTotal": 650,
-    "otherTotal": 1542,
+    "otherTotal": 1544,
     "both": 193,
     "fireOnly": 457,
-    "otherOnly": 1349,
+    "otherOnly": 1351,
     "stats": [
       {
         "number": "650",
@@ -631,7 +631,7 @@ window.__FIRE_OVERRIDES = {
         "desc": "In both FIRE and Shadowserver"
       },
       {
-        "number": "1,542",
+        "number": "1,544",
         "desc": "Shadowserver catalog"
       }
     ],
@@ -643,7 +643,7 @@ window.__FIRE_OVERRIDES = {
     "data": [
       457,
       193,
-      1349
+      1351
     ]
   },
   "fireBeazleyOverlap": {
@@ -713,10 +713,10 @@ window.__FIRE_OVERRIDES = {
   "fireEuvdKevOverlap": {
     "available": true,
     "fireTotal": 650,
-    "otherTotal": 1910,
+    "otherTotal": 1918,
     "both": 449,
     "fireOnly": 201,
-    "otherOnly": 1461,
+    "otherOnly": 1469,
     "stats": [
       {
         "number": "650",
@@ -727,7 +727,7 @@ window.__FIRE_OVERRIDES = {
         "desc": "In both FIRE and EUVD KEV"
       },
       {
-        "number": "1,910",
+        "number": "1,918",
         "desc": "EUVD KEV catalog"
       }
     ],
@@ -739,7 +739,7 @@ window.__FIRE_OVERRIDES = {
     "data": [
       201,
       449,
-      1461
+      1469
     ]
   },
   "fireEpssCorrelation": {
@@ -1023,7 +1023,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 7.4,
-        "y": 73
+        "y": 72
       },
       {
         "x": 7.2,
@@ -1631,7 +1631,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 9.8,
-        "y": 8.4
+        "y": 8.5
       },
       {
         "x": 10,
@@ -1983,7 +1983,7 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 7.2,
-        "y": 75
+        "y": 73
       },
       {
         "x": 9.6,
@@ -2479,11 +2479,11 @@ window.__FIRE_OVERRIDES = {
       },
       {
         "x": 7.3,
-        "y": 46
+        "y": 48
       },
       {
         "x": 7.5,
-        "y": 19
+        "y": 20
       },
       {
         "x": 7.5,
@@ -3309,13 +3309,13 @@ window.__FIRE_OVERRIDES = {
     "available": true,
     "node": {
       "label": [
-        "Critical (50,770, 11.15%)",
-        "High (157,548, 34.61%)",
-        "Medium (190,079, 41.75%)",
-        "Low (18,460, 4.06%)",
-        "No-score (38,381, 8.43%)",
-        "No breach/loss (448,428, 98.50%)",
-        "ICE (6,160, 1.35%)",
+        "Critical (50,865, 11.15%)",
+        "High (157,737, 34.58%)",
+        "Medium (190,355, 41.73%)",
+        "Low (18,481, 4.05%)",
+        "No-score (38,768, 8.50%)",
+        "No breach/loss (449,376, 98.50%)",
+        "ICE (6,180, 1.35%)",
         "FIRE (650, 0.14%)"
       ],
       "color": [
@@ -3365,14 +3365,14 @@ window.__FIRE_OVERRIDES = {
         7
       ],
       "value": [
-        48251,
-        154744,
-        188854,
-        18417,
-        38162,
-        2188,
-        2575,
-        1149,
+        48341,
+        154921,
+        189127,
+        18438,
+        38549,
+        2193,
+        2587,
+        1152,
         40,
         76,
         229,
@@ -3447,10 +3447,10 @@ window.__FIRE_OVERRIDES = {
   "fireIceOverlap": {
     "available": true,
     "fireTotal": 650,
-    "otherTotal": 6711,
+    "otherTotal": 6731,
     "both": 551,
     "fireOnly": 99,
-    "otherOnly": 6160,
+    "otherOnly": 6180,
     "stats": [
       {
         "number": "650",
@@ -3461,7 +3461,7 @@ window.__FIRE_OVERRIDES = {
         "desc": "In both FIRE and ICE (combined)"
       },
       {
-        "number": "6,711",
+        "number": "6,731",
         "desc": "ICE (combined) catalog"
       }
     ],
@@ -3473,7 +3473,7 @@ window.__FIRE_OVERRIDES = {
     "data": [
       99,
       551,
-      6160
+      6180
     ]
   },
   "fireMandiantOverlap": {
@@ -5155,14 +5155,14 @@ window.__FIRE_OVERRIDES = {
   },
   "privtoolsMitre": {
     "available": true,
-    "fireTotal": 352,
+    "fireTotal": 356,
     "otherTotal": 625,
     "both": 6,
-    "fireOnly": 346,
+    "fireOnly": 350,
     "otherOnly": 619,
     "stats": [
       {
-        "number": "352",
+        "number": "356",
         "desc": "PrivTools EU groups"
       },
       {
@@ -5180,21 +5180,21 @@ window.__FIRE_OVERRIDES = {
       "ATT&CK only"
     ],
     "data": [
-      346,
+      350,
       6,
       619
     ]
   },
   "ransomfeedMitre": {
     "available": true,
-    "fireTotal": 378,
+    "fireTotal": 382,
     "otherTotal": 625,
     "both": 8,
-    "fireOnly": 370,
+    "fireOnly": 374,
     "otherOnly": 617,
     "stats": [
       {
-        "number": "378",
+        "number": "382",
         "desc": "RansomFeed.it gangs"
       },
       {
@@ -5212,7 +5212,7 @@ window.__FIRE_OVERRIDES = {
       "ATT&CK only"
     ],
     "data": [
-      370,
+      374,
       8,
       617
     ]
@@ -9602,8 +9602,8 @@ window.__FIRE_OVERRIDES = {
         "Other vectors"
       ],
       "data": [
-        22434,
-        322099
+        22487,
+        322627
       ],
       "topVector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
     }
@@ -9624,7 +9624,7 @@ window.__FIRE_OVERRIDES = {
         "desc": "Overlap with CISA KEV"
       },
       {
-        "value": 6160,
+        "value": 6180,
         "suffix": "",
         "isAccent": false,
         "isStatic": false,
@@ -9638,5 +9638,5 @@ window.__FIRE_OVERRIDES = {
       }
     ]
   },
-  "lastUpdated": "2026/12/30"
+  "lastUpdated": "2026/12/31"
 };

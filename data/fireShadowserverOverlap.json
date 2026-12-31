@@ -1,10 +1,10 @@
 {
   "available": true,
   "fireTotal": 650,
-  "otherTotal": 1542,
+  "otherTotal": 1544,
   "both": 193,
   "fireOnly": 457,
-  "otherOnly": 1349,
+  "otherOnly": 1351,
   "stats": [
     {
       "number": "650",
@@ -15,7 +15,7 @@
       "desc": "In both FIRE and Shadowserver"
     },
     {
-      "number": "1,542",
+      "number": "1,544",
       "desc": "Shadowserver catalog"
     }
   ],
@@ -27,6 +27,6 @@
   "data": [
     457,
     193,
-    1349
+    1351
   ]
 }

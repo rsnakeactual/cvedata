@@ -1,10 +1,10 @@
 {
-  "totalCVEs": 456151,
-  "headlineHTML": "456,151 CVEs.<br><span>Here's what actually matters.</span>",
+  "totalCVEs": 456674,
+  "headlineHTML": "456,674 CVEs.<br><span>Here's what actually matters.</span>",
   "subtext": "Software vulnerabilities are flaws that attackers can exploit to break into systems. Thousands are discovered every year. Most of the data about them is hard to parse. Here it is in plain English.",
   "stats": [
     {
-      "value": 121352,
+      "value": 121870,
       "suffix": "",
       "isAccent": false,
       "isStatic": false,
@@ -24,7 +24,7 @@
       "desc": "Median time between discovery and CVE publication"
     },
     {
-      "value": 1874,
+      "value": 1882,
       "suffix": "",
       "isAccent": true,
       "isStatic": false,

@@ -1,13 +1,13 @@
 {
   "available": true,
-  "kevTotal": 6711,
+  "kevTotal": 6731,
   "otherTotal": 75651,
   "both": 1962,
-  "kevOnly": 4749,
+  "kevOnly": 4769,
   "otherOnly": 73689,
   "stats": [
     {
-      "number": "29.2%",
+      "number": "29.1%",
       "desc": "of KEVs have an OpenVAS NASL"
     },
     {
@@ -23,7 +23,7 @@
     "OpenVAS only"
   ],
   "data": [
-    4749,
+    4769,
     1962,
     73689
   ]
