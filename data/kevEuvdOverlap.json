@@ -1,21 +1,21 @@
 {
   "available": true,
-  "kevTotal": 6731,
-  "otherTotal": 1918,
-  "both": 1918,
-  "kevOnly": 4813,
+  "kevTotal": 6744,
+  "otherTotal": 1919,
+  "both": 1919,
+  "kevOnly": 4825,
   "otherOnly": 0,
   "stats": [
     {
-      "number": "6,731",
+      "number": "6,744",
       "desc": "KEVs (combined catalog)"
     },
     {
-      "number": "1,918",
+      "number": "1,919",
       "desc": "In both KEVs and EUVD KEV"
     },
     {
-      "number": "1,918",
+      "number": "1,919",
       "desc": "EUVD KEV catalog"
     }
   ],
@@ -25,8 +25,8 @@
     "EUVD KEV only"
   ],
   "data": [
-    4813,
-    1918,
+    4825,
+    1919,
     0
   ]
 }

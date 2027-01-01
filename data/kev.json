@@ -23,7 +23,8 @@
     "2023",
     "2024",
     "2025",
-    "2026"
+    "2026",
+    "2027"
   ],
   "data": [
     1,
@@ -49,17 +50,18 @@
     169,
     170,
     197,
-    290
+    291,
+    0
   ],
   "firstYear": 2002,
   "stats": [
     {
-      "number": "1,882",
+      "number": "1,883",
       "isAccent": true,
       "desc": "Total KEVs in CISA's catalog — the definitive list of \"known used\" vulnerabilities"
     },
     {
-      "number": "290",
+      "number": "291",
       "isAccent": false,
       "desc": "KEVs in 2026 — the peak year"
     },
