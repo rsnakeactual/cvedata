@@ -1,21 +1,21 @@
 {
   "available": true,
-  "kevTotal": 6744,
-  "otherTotal": 153,
-  "both": 153,
-  "kevOnly": 6591,
+  "kevTotal": 6765,
+  "otherTotal": 155,
+  "both": 155,
+  "kevOnly": 6610,
   "otherOnly": 0,
   "stats": [
     {
-      "number": "6,744",
+      "number": "6,765",
       "desc": "KEVs (combined catalog)"
     },
     {
-      "number": "153",
+      "number": "155",
       "desc": "In both KEVs and Beazley Security"
     },
     {
-      "number": "153",
+      "number": "155",
       "desc": "Beazley Security catalog"
     }
   ],
@@ -25,8 +25,8 @@
     "Beazley only"
   ],
   "data": [
-    6591,
-    153,
+    6610,
+    155,
     0
   ]
 }

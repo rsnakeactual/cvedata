@@ -58,9 +58,9 @@
     6789,
     6032,
     6303,
-    4875,
-    3065,
-    0
+    4877,
+    3111,
+    1
   ],
   "cna": [
     5,
@@ -85,18 +85,18 @@
     9707,
     10941,
     13691,
-    17337,
+    17338,
     20858,
     25495,
-    33090,
-    40910,
-    119358,
-    16
+    33093,
+    40911,
+    119511,
+    54
   ],
-  "cnaPctLatest": 100,
+  "cnaPctLatest": 98,
   "insights": [
     {
-      "number": "100%",
+      "number": "98%",
       "desc": "Of CVEs in latest year were assigned by CNAs (companies), not MITRE."
     },
     {

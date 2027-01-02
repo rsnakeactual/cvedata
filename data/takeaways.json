@@ -2,14 +2,14 @@
   "available": true,
   "items": [
     {
-      "num": "457,229",
+      "num": "457,474",
       "title": "The CVE flood",
-      "body": "16 CVEs were published in 2027. Total has passed 457,229 and keeps growing."
+      "body": "55 CVEs were published in 2027. Total has passed 457,474 and keeps growing."
     },
     {
-      "num": "4.84%",
+      "num": "4.87%",
       "title": "Critical ≠ exploited",
-      "body": "Only 4.84% of Critical CVEs are actually exploited. CVSS severity is not an indicator of what attackers use."
+      "body": "Only 4.87% of Critical CVEs are actually exploited. CVSS severity is not an indicator of what attackers use."
     },
     {
       "num": "21%",
@@ -19,17 +19,17 @@
     {
       "num": "9.8",
       "title": "Overrepresented scores",
-      "body": "CVSS 9.8 appears far more often than the calculator would predict (28150:1 ratio). Researchers and hackers have strong preferences."
+      "body": "CVSS 9.8 appears far more often than the calculator would predict (28160:1 ratio). Researchers and hackers have strong preferences."
     },
     {
-      "num": "1",
-      "title": "KEVs with no score",
-      "body": "Exploited in the wild but no CVSS score. Companies can't prioritize these by CVSS alone."
-    },
-    {
-      "num": "19,752",
+      "num": "19,754",
       "title": "Rejected CVEs",
       "body": "Duplicates, errors, and non-vulnerabilities that slipped through. Quality control is straining."
+    },
+    {
+      "num": "23 days",
+      "title": "Publication delay",
+      "body": "Median time from discovery to CVE publication. The gap leaves flaws known but untracked."
     }
   ]
 }

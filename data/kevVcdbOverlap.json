@@ -1,13 +1,13 @@
 {
   "available": true,
-  "kevTotal": 6744,
+  "kevTotal": 6765,
   "otherTotal": 37,
   "both": 37,
-  "kevOnly": 6707,
+  "kevOnly": 6728,
   "otherOnly": 0,
   "stats": [
     {
-      "number": "6,744",
+      "number": "6,765",
       "desc": "KEVs (combined catalog)"
     },
     {
@@ -27,7 +27,7 @@
     "VCDB only"
   ],
   "data": [
-    6707,
+    6728,
     37,
     0
   ]

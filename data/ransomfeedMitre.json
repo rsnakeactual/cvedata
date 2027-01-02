@@ -1,13 +1,13 @@
 {
   "available": true,
-  "fireTotal": 382,
+  "fireTotal": 384,
   "otherTotal": 625,
   "both": 8,
-  "fireOnly": 374,
+  "fireOnly": 376,
   "otherOnly": 617,
   "stats": [
     {
-      "number": "382",
+      "number": "384",
       "desc": "RansomFeed.it gangs"
     },
     {
@@ -25,7 +25,7 @@
     "ATT&CK only"
   ],
   "data": [
-    374,
+    376,
     8,
     617
   ]
